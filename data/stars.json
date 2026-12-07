@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06 16:56 UTC",
+  "last_updated": "2026-12-07 21:39 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7252,
+        "stars": 7250,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3118,8 +3118,8 @@
           "openai",
           "self-hosted"
         ],
-        "pushed_at": "2026-12-06T05:54:01Z",
-        "updated_at": "2026-12-05T18:15:08Z",
+        "pushed_at": "2026-12-07T12:28:50Z",
+        "updated_at": "2026-12-07T13:15:32Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -4429,13 +4429,13 @@
         "name": "mcp-chrome",
         "owner": "hangwin",
         "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-        "stars": 12573,
+        "stars": 12575,
         "language": "TypeScript",
         "url": "https://github.com/hangwin/mcp-chrome",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-01-06T13:05:39Z",
-        "updated_at": "2026-12-06T06:05:32Z",
+        "updated_at": "2026-12-07T19:12:32Z",
         "starred_at": "2025-08-25T14:40:10Z"
       },
       "summary": {
@@ -31424,7 +31424,7 @@
         "name": "SmartStashDB",
         "owner": "Johonsoy",
         "description": "A High-Performance Key-Value Store",
-        "stars": 339,
+        "stars": 337,
         "language": "Go",
         "url": "https://github.com/Johonsoy/SmartStashDB",
         "homepage": "",
@@ -31435,7 +31435,7 @@
           "write-ahead-logging"
         ],
         "pushed_at": "2025-05-22T13:38:05Z",
-        "updated_at": "2026-12-04T12:27:58Z",
+        "updated_at": "2026-12-07T12:12:57Z",
         "starred_at": "2025-11-21T20:03:42Z"
       },
       "summary": {
@@ -31567,7 +31567,7 @@
         "name": "freephdlabor",
         "owner": "ltjed",
         "description": "freephdlabor: customizing personalized multiagent systems that researchs 24/7 on your own scientific problem",
-        "stars": 727,
+        "stars": 726,
         "language": "Python",
         "url": "https://github.com/ltjed/freephdlabor",
         "homepage": "https://freephdlabor.github.io/",
@@ -31579,7 +31579,7 @@
           "research-automation"
         ],
         "pushed_at": "2026-09-03T18:28:58Z",
-        "updated_at": "2026-12-06T13:03:47Z",
+        "updated_at": "2026-12-07T05:01:53Z",
         "starred_at": "2025-11-09T08:28:04Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 4911,
+        "stars": 4931,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31814,8 +31814,8 @@
           "llm",
           "openharmony"
         ],
-        "pushed_at": "2026-12-06T14:17:46Z",
-        "updated_at": "2026-12-06T15:56:01Z",
+        "pushed_at": "2026-12-07T03:10:07Z",
+        "updated_at": "2026-12-07T19:38:55Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 210288,
+        "stars": 210402,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-06T16:30:57Z",
+        "updated_at": "2026-12-07T21:32:42Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -32649,7 +32649,7 @@
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-03-20T12:43:19Z",
-        "updated_at": "2026-12-03T19:45:55Z",
+        "updated_at": "2026-12-07T18:01:52Z",
         "starred_at": "2025-09-18T13:29:59Z"
       },
       "summary": {
@@ -32767,7 +32767,7 @@
           "sbt",
           "scala"
         ],
-        "pushed_at": "2026-11-30T07:24:29Z",
+        "pushed_at": "2026-12-07T07:20:02Z",
         "updated_at": "2026-12-03T12:21:01Z",
         "starred_at": "2025-09-18T00:10:14Z"
       },
@@ -32794,13 +32794,13 @@
         "name": "openwebui",
         "owner": "xzygreen",
         "description": "openwebui on pages with webdav",
-        "stars": 346,
+        "stars": 344,
         "language": "Shell",
         "url": "https://github.com/xzygreen/openwebui",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-07-23T03:47:45Z",
-        "updated_at": "2026-12-05T07:10:04Z",
+        "updated_at": "2026-12-07T12:13:12Z",
         "starred_at": "2025-09-08T05:54:34Z"
       },
       "summary": {
@@ -32828,7 +32828,7 @@
         "name": "TypeFX.js",
         "owner": "Zqysl",
         "description": "A modern typewriter effect library in plain JavaScript: type, erase, select – almost anything you’d do on a keyboard.",
-        "stars": 321,
+        "stars": 322,
         "language": "TypeScript",
         "url": "https://github.com/Zqysl/TypeFX.js",
         "homepage": "",
@@ -32839,7 +32839,7 @@
           "typewriter-effect"
         ],
         "pushed_at": "2026-03-24T12:15:26Z",
-        "updated_at": "2026-12-04T17:50:13Z",
+        "updated_at": "2026-12-07T00:05:35Z",
         "starred_at": "2025-09-08T08:35:41Z"
       },
       "summary": {
@@ -32929,13 +32929,13 @@
         "name": "shuprophet",
         "owner": "William-Liwei",
         "description": "SHU Prophet - A New Generation of time series intelligent analysis and decision-making platform",
-        "stars": 264,
+        "stars": 265,
         "language": "JavaScript",
         "url": "https://github.com/William-Liwei/shuprophet",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-11-30T11:39:54Z",
-        "updated_at": "2026-12-03T12:21:45Z",
+        "updated_at": "2026-12-07T02:32:59Z",
         "starred_at": "2025-09-07T19:23:50Z"
       },
       "summary": {
@@ -33211,7 +33211,7 @@
         "name": "MeiProGen",
         "owner": "Whatp",
         "description": "A comprehensive Vue 3 application enabling users to dynamically generate GitHub profile README files with customizable blocks.",
-        "stars": 83,
+        "stars": 81,
         "language": "Vue",
         "url": "https://github.com/Whatp/MeiProGen",
         "homepage": "https://progen.meilingluo.cn",
@@ -33221,7 +33221,7 @@
           "vue"
         ],
         "pushed_at": "2025-07-29T08:33:03Z",
-        "updated_at": "2026-11-09T18:01:43Z",
+        "updated_at": "2026-12-07T12:13:21Z",
         "starred_at": "2025-08-25T09:37:42Z"
       },
       "summary": {
@@ -33265,7 +33265,7 @@
           "vite",
           "vue"
         ],
-        "pushed_at": "2026-12-06T15:53:12Z",
+        "pushed_at": "2026-12-07T10:13:53Z",
         "updated_at": "2026-12-03T12:21:01Z",
         "starred_at": "2025-08-25T03:56:43Z"
       },
@@ -33491,13 +33491,13 @@
         "name": "dnspod-monitor",
         "owner": "harren-collections",
         "description": "",
-        "stars": 239,
+        "stars": 240,
         "language": "Python",
         "url": "https://github.com/harren-collections/dnspod-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-09-06T17:59:50Z",
-        "updated_at": "2026-12-05T21:26:12Z",
+        "updated_at": "2026-12-06T23:23:50Z",
         "starred_at": "2025-07-29T19:57:11Z"
       },
       "summary": {
@@ -33609,7 +33609,7 @@
         "name": "arkTS",
         "owner": "ohosvscode",
         "description": "🧩 VSCode鸿蒙ArkTS插件 ✨✍️ 支持各种补全/跳转 ⛺️ 支持codelinter检测代码错误 🎵 VSCode HarmonyOS ArkTS plugin for personal use ✨✍️ supports source code navigation and completion  ⛺️ supports codelinter to detect errors",
-        "stars": 871,
+        "stars": 869,
         "language": "TypeScript",
         "url": "https://github.com/ohosvscode/arkTS",
         "homepage": "https://marketplace.visualstudio.com/items?itemName=NailyZero.vscode-naily-ets",
@@ -33623,8 +33623,8 @@
           "vscode",
           "vscode-extensions"
         ],
-        "pushed_at": "2026-12-06T01:57:18Z",
-        "updated_at": "2026-12-06T11:30:07Z",
+        "pushed_at": "2026-12-07T19:22:51Z",
+        "updated_at": "2026-12-07T12:13:12Z",
         "starred_at": "2025-07-26T17:07:22Z"
       },
       "summary": {
@@ -33650,7 +33650,7 @@
         "name": "FastAPI-Template",
         "owner": "JiayuXu0",
         "description": "A production-ready FastAPI backend template with clean architecture. 一个功能完整、架构清晰的企业级FastAPI后端模板，专为团队开发设计，开箱即用。",
-        "stars": 539,
+        "stars": 537,
         "language": "Python",
         "url": "https://github.com/JiayuXu0/FastAPI-Template",
         "homepage": "https://jiayuxu0.github.io/FastAPI-Template/",
@@ -33670,7 +33670,7 @@
           "uvicorn"
         ],
         "pushed_at": "2026-05-07T02:38:00Z",
-        "updated_at": "2026-12-03T03:19:40Z",
+        "updated_at": "2026-12-07T12:13:21Z",
         "starred_at": "2025-07-26T21:54:51Z"
       },
       "summary": {
@@ -33728,7 +33728,7 @@
         "name": "Milo-discord-fun-bot",
         "owner": "msgaxzzz",
         "description": "Open-source Discord bot for community operations, support, and lightweight moderation.",
-        "stars": 328,
+        "stars": 327,
         "language": "Python",
         "url": "https://github.com/msgaxzzz/Milo-discord-fun-bot",
         "homepage": "https://milo-discord-bot.menice.dev",
@@ -33739,7 +33739,7 @@
           "python"
         ],
         "pushed_at": "2026-03-20T20:56:10Z",
-        "updated_at": "2026-12-05T22:04:42Z",
+        "updated_at": "2026-12-07T12:13:21Z",
         "starred_at": "2025-07-23T11:52:10Z"
       },
       "summary": {
@@ -33831,7 +33831,7 @@
         "name": "frost-iot",
         "owner": "footprintcat",
         "description": "【🚧 项目目前尚处于开发阶段，暂未完成开发，请过段时间再来看吧】寒霜物联 —— 支持轻量化快速接入的 IoT 设备统一接入平台",
-        "stars": 365,
+        "stars": 363,
         "language": "Java",
         "url": "https://github.com/footprintcat/frost-iot",
         "homepage": "https://iot.footprintcat.com/",
@@ -33840,7 +33840,7 @@
           "frost-iot"
         ],
         "pushed_at": "2025-10-30T10:03:00Z",
-        "updated_at": "2026-12-03T12:21:18Z",
+        "updated_at": "2026-12-07T12:13:16Z",
         "starred_at": "2025-07-23T10:36:36Z"
       },
       "summary": {
@@ -33911,7 +33911,7 @@
           "xiaohongshu-downloader",
           "xiaohongshu-scraper"
         ],
-        "pushed_at": "2026-11-30T10:09:36Z",
+        "pushed_at": "2026-12-07T08:05:10Z",
         "updated_at": "2026-12-04T23:41:13Z",
         "starred_at": "2025-07-23T07:04:15Z"
       },
@@ -34002,7 +34002,7 @@
         "name": "D-OnlineJudge",
         "owner": "Decade-qiu",
         "description": "A full-stack online coding platform powered by Spring Cloud microservices and a Vue 3 frontend, offering scalable, secure, and interactive coding challenges.",
-        "stars": 213,
+        "stars": 211,
         "language": "Java",
         "url": "https://github.com/Decade-qiu/D-OnlineJudge",
         "homepage": "",
@@ -34015,7 +34015,7 @@
           "vue3"
         ],
         "pushed_at": "2026-02-11T18:18:24Z",
-        "updated_at": "2026-12-03T12:21:06Z",
+        "updated_at": "2026-12-07T12:13:04Z",
         "starred_at": "2025-07-22T21:10:49Z"
       },
       "summary": {
@@ -34041,13 +34041,13 @@
         "name": "DeepX",
         "owner": "X1lyS",
         "description": "一款SRC、红队场景下，寻找隐藏资产的神器！",
-        "stars": 105,
+        "stars": 103,
         "language": "Python",
         "url": "https://github.com/X1lyS/DeepX",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-20T04:31:12Z",
-        "updated_at": "2026-11-05T06:33:42Z",
+        "updated_at": "2026-12-07T12:13:20Z",
         "starred_at": "2025-07-22T12:44:25Z"
       },
       "summary": {
@@ -34073,13 +34073,13 @@
         "name": "aibotgo",
         "owner": "shengdingbox",
         "description": "🚀 AI 长文本大模型逆向API白嫖测试【特长：长文本解读整理】，支持高速流式输出、智能体对话、联网搜索、长文档解读、图像OCR、多轮对话，零配置部署，多路token支持，自动清理会话痕迹。",
-        "stars": 442,
+        "stars": 441,
         "language": "Java",
         "url": "https://github.com/shengdingbox/aibotgo",
         "homepage": "https://aibotgo.vercel.app",
         "topics": [],
         "pushed_at": "2025-12-05T03:26:43Z",
-        "updated_at": "2026-12-05T05:12:23Z",
+        "updated_at": "2026-12-07T12:13:05Z",
         "starred_at": "2025-07-22T12:37:43Z"
       },
       "summary": {
@@ -34241,13 +34241,13 @@
         "name": "platform-frontend",
         "owner": "hedwa",
         "description": "",
-        "stars": 288,
+        "stars": 286,
         "language": "Vue",
         "url": "https://github.com/hedwa/platform-frontend",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-19T13:20:59Z",
-        "updated_at": "2026-12-03T12:21:27Z",
+        "updated_at": "2026-12-07T12:13:19Z",
         "starred_at": "2025-07-21T21:30:06Z"
       },
       "summary": {
@@ -34369,7 +34369,7 @@
         "name": "cmpedu-dl",
         "owner": "yanyaoli",
         "description": "机械工业出版社教育服务网资源下载，无需登录，无需教师权限，油猴脚本。",
-        "stars": 309,
+        "stars": 307,
         "language": "JavaScript",
         "url": "https://github.com/yanyaoli/cmpedu-dl",
         "homepage": "https://greasyfork.org/scripts/483095",
@@ -34378,7 +34378,7 @@
           "tampermonkey"
         ],
         "pushed_at": "2026-03-18T09:44:19Z",
-        "updated_at": "2026-12-03T12:21:03Z",
+        "updated_at": "2026-12-07T12:12:42Z",
         "starred_at": "2025-07-20T16:38:17Z"
       },
       "summary": {
@@ -34438,13 +34438,13 @@
         "name": "2048--",
         "owner": "sz30",
         "description": "2048++:An enhanced version based on the classic sudoku game 2048, adding interesting recall and cheat features!!",
-        "stars": 526,
+        "stars": 524,
         "language": "HTML",
         "url": "https://github.com/sz30/2048--",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-11-10T09:30:46Z",
-        "updated_at": "2026-12-06T12:24:05Z",
+        "updated_at": "2026-12-07T12:13:17Z",
         "starred_at": "2025-07-20T09:29:03Z"
       },
       "summary": {
@@ -34776,7 +34776,7 @@
         "name": "Sage",
         "owner": "ZHangZHengEric",
         "description": "An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP, stateful execution, and multi-agent workflows.",
-        "stars": 1229,
+        "stars": 1227,
         "language": "Python",
         "url": "https://github.com/ZHangZHengEric/Sage",
         "homepage": "https://zhangzhengeric.github.io/Sage/",
@@ -34793,8 +34793,8 @@
           "self-evolving-agents",
           "workflow"
         ],
-        "pushed_at": "2026-12-06T15:26:09Z",
-        "updated_at": "2026-12-04T17:35:55Z",
+        "pushed_at": "2026-12-07T10:14:14Z",
+        "updated_at": "2026-12-07T12:13:18Z",
         "starred_at": "2025-06-20T12:41:29Z"
       },
       "summary": {
@@ -35014,7 +35014,7 @@
         "name": "reaction",
         "owner": "lumia431",
         "description": "A lightweight, header-only, high-performance reactive programming framework for C++20.",
-        "stars": 606,
+        "stars": 604,
         "language": "C++",
         "url": "https://github.com/lumia431/reaction",
         "homepage": "",
@@ -35026,7 +35026,7 @@
           "ui-dataflow"
         ],
         "pushed_at": "2025-12-09T02:54:07Z",
-        "updated_at": "2026-12-03T12:24:10Z",
+        "updated_at": "2026-12-07T12:13:13Z",
         "starred_at": "2025-06-19T18:27:12Z"
       },
       "summary": {
@@ -35084,13 +35084,13 @@
         "name": "DreamForge",
         "owner": "cookies0814",
         "description": "",
-        "stars": 91,
+        "stars": 89,
         "language": "HTML",
         "url": "https://github.com/cookies0814/DreamForge",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-06T16:10:46Z",
-        "updated_at": "2026-11-05T06:33:37Z",
+        "updated_at": "2026-12-07T12:13:18Z",
         "starred_at": "2025-06-19T17:10:27Z"
       },
       "summary": {
@@ -35315,13 +35315,13 @@
         "name": "cf-vps-monitor",
         "owner": "kadidalax",
         "description": "用cloudflare worker搭建的vps探针+网站检测 面板，部署简单，不需要服务器。",
-        "stars": 940,
+        "stars": 939,
         "language": "TypeScript",
         "url": "https://github.com/kadidalax/cf-vps-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-26T16:36:17Z",
-        "updated_at": "2026-12-06T08:28:16Z",
+        "updated_at": "2026-12-07T12:43:56Z",
         "starred_at": "2025-06-18T16:04:51Z"
       },
       "summary": {
@@ -35526,13 +35526,13 @@
         "name": "MuLAAIP",
         "owner": "trashTian",
         "description": "The implementation of our ICME 2025 paper \"Multi-Modality Representation Learning for Antibody-Antigen Interactions Prediction\"",
-        "stars": 208,
+        "stars": 206,
         "language": "Python",
         "url": "https://github.com/trashTian/MuLAAIP",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-11-11T13:56:20Z",
-        "updated_at": "2026-12-04T09:31:54Z",
+        "updated_at": "2026-12-07T12:13:04Z",
         "starred_at": "2025-06-18T09:56:16Z"
       },
       "summary": {
@@ -35736,13 +35736,13 @@
         "name": "PrettySQL",
         "owner": "SiYuan-2002",
         "description": "PrettySQL 是一款基于 IntelliJ IDEA 的轻量级插件，致力于提升 SQL 开发体验，集成了 SQL 格式美化、高亮表结构提示、SQL检查、执行报告分析等功能，为日常开发中频繁处理 SQL 的用户提供便捷、清晰、可视化的开发辅助。",
-        "stars": 247,
+        "stars": 245,
         "language": "Java",
         "url": "https://github.com/SiYuan-2002/PrettySQL",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-27T09:41:24Z",
-        "updated_at": "2026-12-03T12:21:28Z",
+        "updated_at": "2026-12-07T12:13:19Z",
         "starred_at": "2025-06-17T08:28:26Z"
       },
       "summary": {
@@ -35803,7 +35803,7 @@
         "name": "goooqo",
         "owner": "doytowin",
         "description": "GoooQo is a database access framework implemented in Go, based on OQM technique.",
-        "stars": 162,
+        "stars": 160,
         "language": "Go",
         "url": "https://github.com/doytowin/goooqo",
         "homepage": "https://goooqo.docs.doyto.win",
@@ -35815,7 +35815,7 @@
           "orm"
         ],
         "pushed_at": "2026-08-31T13:38:49Z",
-        "updated_at": "2026-11-05T06:33:12Z",
+        "updated_at": "2026-12-07T12:12:42Z",
         "starred_at": "2025-06-16T18:24:09Z"
       },
       "summary": {
@@ -36008,13 +36008,13 @@
         "name": "EnergyPatchTST",
         "owner": "William-Liwei",
         "description": "This is an official implementation of \"EnergyPatchTST: Multi-scale Time Series Transformers with Uncertainty Estimation for Energy Forecasting\".",
-        "stars": 377,
+        "stars": 376,
         "language": "Python",
         "url": "https://github.com/William-Liwei/EnergyPatchTST",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-07-27T03:22:26Z",
-        "updated_at": "2026-12-03T12:21:16Z",
+        "updated_at": "2026-12-07T12:09:00Z",
         "starred_at": "2025-06-11T02:38:39Z"
       },
       "summary": {
@@ -36136,7 +36136,7 @@
         "name": "MarkFlowy",
         "owner": "drl990114",
         "description": "A high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing.",
-        "stars": 2456,
+        "stars": 2458,
         "language": "TypeScript",
         "url": "https://github.com/drl990114/MarkFlowy",
         "homepage": "https://www.markflowy.cc",
@@ -36159,7 +36159,7 @@
           "windows-app"
         ],
         "pushed_at": "2026-12-06T10:59:50Z",
-        "updated_at": "2026-12-06T12:57:09Z",
+        "updated_at": "2026-12-07T19:12:12Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
       "summary": {
@@ -36222,13 +36222,13 @@
         "name": "SocialNext",
         "owner": "Jsaperrr",
         "description": "",
-        "stars": 377,
+        "stars": 375,
         "language": "TypeScript",
         "url": "https://github.com/Jsaperrr/SocialNext",
         "homepage": "https://social-next-dun.vercel.app",
         "topics": [],
         "pushed_at": "2026-02-03T09:16:26Z",
-        "updated_at": "2026-12-03T12:21:15Z",
+        "updated_at": "2026-12-07T12:13:14Z",
         "starred_at": "2025-06-10T18:41:20Z"
       },
       "summary": {
@@ -36485,7 +36485,7 @@
         "name": "CloudPaste",
         "owner": "ling-drag0n",
         "description": "🌩️ Serverless 自托管的文件管理与文本分享工具/网盘，支持多存储聚合管理和WebDAV 服务挂载。兼容 S3、WebDAV、OneDrive、Google Drive、Telegram、HF、GitHub 等。内置   Markdown 编辑器、30+文件格式预览。支持 Cloudflare Workers 或 Docker 部署。",
-        "stars": 2743,
+        "stars": 2745,
         "language": "JavaScript",
         "url": "https://github.com/ling-drag0n/CloudPaste",
         "homepage": "https://doc.cloudpaste.qzz.io",
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-06T12:51:11Z",
+        "updated_at": "2026-12-07T12:13:15Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -36593,7 +36593,7 @@
         "name": "easy-6digit-domains",
         "owner": "lost66668888",
         "description": "长期更新阿里云6位10年靓号！有需要的自取",
-        "stars": 358,
+        "stars": 356,
         "language": "Python",
         "url": "https://github.com/lost66668888/easy-6digit-domains",
         "homepage": "",
@@ -36607,7 +36607,7 @@
           "xyz-domain-name"
         ],
         "pushed_at": "2025-10-18T09:34:33Z",
-        "updated_at": "2026-12-04T22:43:49Z",
+        "updated_at": "2026-12-07T12:13:18Z",
         "starred_at": "2025-06-09T02:37:43Z"
       },
       "summary": {
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 870,
+        "stars": 873,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-06T05:35:39Z",
+        "updated_at": "2026-12-07T16:03:28Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37085,13 +37085,13 @@
         "name": "swap_manage",
         "owner": "heyuecock",
         "description": "linux虚拟内存管理",
-        "stars": 103,
+        "stars": 101,
         "language": "Shell",
         "url": "https://github.com/heyuecock/swap_manage",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-12T12:57:01Z",
-        "updated_at": "2026-12-03T12:21:10Z",
+        "updated_at": "2026-12-07T12:13:12Z",
         "starred_at": "2025-06-07T15:17:27Z"
       },
       "summary": {
@@ -37117,13 +37117,13 @@
         "name": "AzureDreamWebsite",
         "owner": "Mcxiaocaibug",
         "description": "AzureDreamWebsite",
-        "stars": 357,
+        "stars": 355,
         "language": "Svelte",
         "url": "https://github.com/Mcxiaocaibug/AzureDreamWebsite",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-11-28T11:56:22Z",
-        "updated_at": "2026-12-05T15:11:50Z",
+        "updated_at": "2026-12-07T12:13:12Z",
         "starred_at": "2025-06-07T12:29:47Z"
       },
       "summary": {
@@ -37149,7 +37149,7 @@
         "name": "saga-reader",
         "owner": "sopaco",
         "description": "💪🏻 Blazing-Fast and Extremely-Lightweight Internet Reader driven by AI! Your AI-Powered think tank assistant.(Built with Rust, Tauri & Svelte)",
-        "stars": 515,
+        "stars": 514,
         "language": "Rust",
         "url": "https://github.com/sopaco/saga-reader",
         "homepage": "https://aiqino.netlify.app/",
@@ -37162,7 +37162,7 @@
           "tauri"
         ],
         "pushed_at": "2026-07-11T23:53:03Z",
-        "updated_at": "2026-12-03T11:37:39Z",
+        "updated_at": "2026-12-07T12:13:17Z",
         "starred_at": "2025-06-07T14:26:31Z"
       },
       "summary": {
@@ -37382,13 +37382,13 @@
         "name": "uni-pagination",
         "owner": "taoganio",
         "description": "Uni Pagination 是一个基于 Java 的通用分页框架，它通过抽象化的设计，为不同数据源提供统一的分页查询接口。框架采用模块化架构，现目前集成 JDBC、Mybatis、MongoDB、Elasticsearch 等多种数据源，并提供了灵活的扩展机制。",
-        "stars": 193,
+        "stars": 191,
         "language": "Java",
         "url": "https://github.com/taoganio/uni-pagination",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-12T03:08:34Z",
-        "updated_at": "2026-12-03T12:21:25Z",
+        "updated_at": "2026-12-07T12:13:18Z",
         "starred_at": "2025-06-07T09:58:10Z"
       },
       "summary": {
@@ -37483,13 +37483,13 @@
         "name": "Ncurator",
         "owner": "Yoan98",
         "description": "馆长（NCurator）｜本地办公与视频创作剪辑的 AI 助手",
-        "stars": 454,
+        "stars": 485,
         "language": "TypeScript",
         "url": "https://github.com/Yoan98/Ncurator",
         "homepage": "https://www.guanzhangai.cn/zh",
         "topics": [],
-        "pushed_at": "2026-12-05T02:48:52Z",
-        "updated_at": "2026-12-05T02:12:55Z",
+        "pushed_at": "2026-12-07T10:11:27Z",
+        "updated_at": "2026-12-07T11:16:10Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
       "summary": {
@@ -37581,7 +37581,7 @@
         "name": "orange",
         "owner": "yluiop123",
         "description": "Orange is a Shadcn Admin UI built with Shadcn, Vite, React, Zustand, and React Router.",
-        "stars": 495,
+        "stars": 494,
         "language": "TypeScript",
         "url": "https://github.com/yluiop123/orange",
         "homepage": "https://yluiop123.github.io/orange/",
@@ -37592,7 +37592,7 @@
           "vite"
         ],
         "pushed_at": "2026-11-08T13:35:02Z",
-        "updated_at": "2026-12-03T12:21:29Z",
+        "updated_at": "2026-12-07T12:13:19Z",
         "starred_at": "2025-07-30T20:40:02Z"
       },
       "summary": {
@@ -37650,7 +37650,7 @@
         "name": "openagent",
         "owner": "Haohao-end",
         "description": "What if OpenAI Deep Research and Dify were one platform? OpenAgent — harness architecture for rapidly building vertical AI agents, with deep reasoning loops, visual workflows, RAG, and A2A delegation. ",
-        "stars": 757,
+        "stars": 756,
         "language": "Python",
         "url": "https://github.com/Haohao-end/openagent",
         "homepage": "https://openllm.cloud",
@@ -37677,7 +37677,7 @@
           "weaviate"
         ],
         "pushed_at": "2026-12-04T10:08:45Z",
-        "updated_at": "2026-12-06T13:50:45Z",
+        "updated_at": "2026-12-07T12:13:20Z",
         "starred_at": "2025-11-09T06:43:19Z"
       },
       "summary": {
@@ -37735,7 +37735,7 @@
         "name": "Classworks",
         "owner": "Moonrend",
         "description": "适用于班级大屏的作业板小工具",
-        "stars": 342,
+        "stars": 343,
         "language": "Vue",
         "url": "https://github.com/Moonrend/Classworks",
         "homepage": "https://cs.houlang.cloud",
@@ -37747,7 +37747,7 @@
           "educational-software"
         ],
         "pushed_at": "2026-10-02T13:21:06Z",
-        "updated_at": "2026-12-03T12:21:07Z",
+        "updated_at": "2026-12-07T15:13:14Z",
         "starred_at": "2025-11-08T17:12:03Z"
       },
       "summary": {
@@ -38072,7 +38072,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-06-16T15:48:58Z",
-      "updated_at": "2026-12-06"
+      "updated_at": "2026-12-07"
     },
     "flechazo-crushed/webmeta-cli": {
       "metadata": {
@@ -38096,7 +38096,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-05-05T02:47:54Z",
-      "updated_at": "2026-12-06"
+      "updated_at": "2026-12-07"
     },
     "fastbyte19/terraform-docker-postgresql": {
       "metadata": {
@@ -38187,7 +38187,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-07-27T10:33:47Z",
-      "updated_at": "2026-12-06"
+      "updated_at": "2026-12-07"
     },
     "fastbyte18/Solana-NFT-Marketplace-by-CandyMachine": {
       "metadata": {
@@ -38230,7 +38230,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-11-21T01:15:31Z",
-      "updated_at": "2026-12-06"
+      "updated_at": "2026-12-07"
     },
     "4pwn/CERBERUS-OPSCT": {
       "metadata": {
@@ -38259,7 +38259,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-08-11T07:51:54Z",
-      "updated_at": "2026-12-06"
+      "updated_at": "2026-12-07"
     },
     "4pwn/NXJS-ARCH": {
       "metadata": {
@@ -38309,7 +38309,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-10-15T21:53:03Z",
-      "updated_at": "2026-12-06"
+      "updated_at": "2026-12-07"
     },
     "hixtty/domain-manage": {
       "metadata": {
@@ -38333,7 +38333,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-12-04T02:14:09Z",
-      "updated_at": "2026-12-06"
+      "updated_at": "2026-12-07"
     },
     "tiouoo/archive": {
       "metadata": {
