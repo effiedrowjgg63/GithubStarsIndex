@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08 20:11 UTC",
+  "last_updated": "2026-12-09 23:17 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7251,
+        "stars": 7250,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3119,7 +3119,7 @@
           "self-hosted"
         ],
         "pushed_at": "2026-12-08T07:07:21Z",
-        "updated_at": "2026-12-08T18:09:31Z",
+        "updated_at": "2026-12-09T22:43:40Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -4435,7 +4435,7 @@
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-01-06T13:05:39Z",
-        "updated_at": "2026-12-08T08:25:21Z",
+        "updated_at": "2026-12-09T16:06:06Z",
         "starred_at": "2025-08-25T14:40:10Z"
       },
       "summary": {
@@ -31324,7 +31324,7 @@
         "name": "snow-cli",
         "owner": "MayDay-wpf",
         "description": "Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.运行在终端的 AI 编程智能体，同时兼容 Deepseek、OpenAI、Gemini和Claude。",
-        "stars": 1072,
+        "stars": 1073,
         "language": "TypeScript",
         "url": "https://github.com/MayDay-wpf/snow-cli",
         "homepage": "",
@@ -31334,7 +31334,7 @@
           "ai-coding"
         ],
         "pushed_at": "2026-11-30T05:57:52Z",
-        "updated_at": "2026-12-08T07:02:33Z",
+        "updated_at": "2026-12-09T00:30:00Z",
         "starred_at": "2025-11-23T10:29:17Z"
       },
       "summary": {
@@ -31656,7 +31656,7 @@
         "name": "WHartTest",
         "owner": "MGdaasLab",
         "description": "WHartTest 是一款AI驱动的测试自动化平台，实现从需求到可执行测试用例的自动化生成与管理，帮助测试团队提升效率与覆盖率。 (WHartTest is an AI-driven test automation platform that automates the generation and management of executable test cases from requirements, helping testing teams improve efficiency and coverage.)",
-        "stars": 1111,
+        "stars": 1113,
         "language": "Python",
         "url": "https://github.com/MGdaasLab/WHartTest",
         "homepage": "https://wharttest.mgdaas.com/",
@@ -31669,7 +31669,7 @@
           "test-case-generation"
         ],
         "pushed_at": "2026-11-12T09:01:08Z",
-        "updated_at": "2026-12-06T12:24:06Z",
+        "updated_at": "2026-12-09T06:26:26Z",
         "starred_at": "2025-11-09T01:37:27Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 4935,
+        "stars": 4954,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31814,8 +31814,8 @@
           "llm",
           "openharmony"
         ],
-        "pushed_at": "2026-12-08T09:26:02Z",
-        "updated_at": "2026-12-08T20:08:11Z",
+        "pushed_at": "2026-12-09T03:19:31Z",
+        "updated_at": "2026-12-09T22:33:33Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 210507,
+        "stars": 210629,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-08T20:04:30Z",
+        "updated_at": "2026-12-09T23:08:23Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -32149,7 +32149,7 @@
         "name": "llm-interview-code",
         "owner": "AIR-hl",
         "description": "LLM面试常见手撕合集",
-        "stars": 655,
+        "stars": 656,
         "language": "Jupyter Notebook",
         "url": "https://github.com/AIR-hl/llm-interview-code",
         "homepage": "",
@@ -32160,7 +32160,7 @@
           "lm"
         ],
         "pushed_at": "2026-06-19T14:22:10Z",
-        "updated_at": "2026-12-08T08:35:58Z",
+        "updated_at": "2026-12-09T13:31:52Z",
         "starred_at": "2025-10-02T04:30:36Z"
       },
       "summary": {
@@ -33265,7 +33265,7 @@
           "vite",
           "vue"
         ],
-        "pushed_at": "2026-12-08T18:08:15Z",
+        "pushed_at": "2026-12-09T15:52:35Z",
         "updated_at": "2026-12-03T12:21:01Z",
         "starred_at": "2025-08-25T03:56:43Z"
       },
@@ -33623,7 +33623,7 @@
           "vscode",
           "vscode-extensions"
         ],
-        "pushed_at": "2026-12-08T09:40:07Z",
+        "pushed_at": "2026-12-09T22:03:14Z",
         "updated_at": "2026-12-08T15:30:16Z",
         "starred_at": "2025-07-26T17:07:22Z"
       },
@@ -33650,7 +33650,7 @@
         "name": "FastAPI-Template",
         "owner": "JiayuXu0",
         "description": "A production-ready FastAPI backend template with clean architecture. 一个功能完整、架构清晰的企业级FastAPI后端模板，专为团队开发设计，开箱即用。",
-        "stars": 537,
+        "stars": 538,
         "language": "Python",
         "url": "https://github.com/JiayuXu0/FastAPI-Template",
         "homepage": "https://jiayuxu0.github.io/FastAPI-Template/",
@@ -33670,7 +33670,7 @@
           "uvicorn"
         ],
         "pushed_at": "2026-05-07T02:38:00Z",
-        "updated_at": "2026-12-07T12:13:21Z",
+        "updated_at": "2026-12-09T10:10:15Z",
         "starred_at": "2025-07-26T21:54:51Z"
       },
       "summary": {
@@ -34793,7 +34793,7 @@
           "self-evolving-agents",
           "workflow"
         ],
-        "pushed_at": "2026-12-08T09:16:47Z",
+        "pushed_at": "2026-12-09T03:32:55Z",
         "updated_at": "2026-12-08T15:30:17Z",
         "starred_at": "2025-06-20T12:41:29Z"
       },
@@ -35052,13 +35052,13 @@
         "name": "Hax_Woiden_Expiration_Monitor",
         "owner": "lbjxr",
         "description": "这是一个用于 Telegram Bot 管理和 HAX.CO.ID 数据中心监控的组合型项目，支持 **Docker 部署** 和 **服务器后台运行** 两种模式。",
-        "stars": 300,
+        "stars": 299,
         "language": "Python",
         "url": "https://github.com/lbjxr/Hax_Woiden_Expiration_Monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-11-27T07:05:07Z",
-        "updated_at": "2026-12-08T15:30:18Z",
+        "updated_at": "2026-12-09T11:51:47Z",
         "starred_at": "2025-06-19T17:54:48Z"
       },
       "summary": {
@@ -35315,13 +35315,13 @@
         "name": "cf-vps-monitor",
         "owner": "kadidalax",
         "description": "用cloudflare worker搭建的vps探针+网站检测 面板，部署简单，不需要服务器。",
-        "stars": 938,
+        "stars": 941,
         "language": "TypeScript",
         "url": "https://github.com/kadidalax/cf-vps-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-26T16:36:17Z",
-        "updated_at": "2026-12-08T01:37:47Z",
+        "updated_at": "2026-12-09T14:15:41Z",
         "starred_at": "2025-06-18T16:04:51Z"
       },
       "summary": {
@@ -36136,7 +36136,7 @@
         "name": "MarkFlowy",
         "owner": "drl990114",
         "description": "A high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing.",
-        "stars": 2457,
+        "stars": 2461,
         "language": "TypeScript",
         "url": "https://github.com/drl990114/MarkFlowy",
         "homepage": "https://www.markflowy.cc",
@@ -36158,8 +36158,8 @@
           "typescript",
           "windows-app"
         ],
-        "pushed_at": "2026-12-06T10:59:50Z",
-        "updated_at": "2026-12-08T09:43:48Z",
+        "pushed_at": "2026-12-09T15:05:11Z",
+        "updated_at": "2026-12-09T07:19:43Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
       "summary": {
@@ -36254,13 +36254,13 @@
         "name": "cfnatddns",
         "owner": "onlyno999",
         "description": "cf全自动优选工具cfnatddns直接下载那个压缩包，CFNATDDNS，Windows版本运行完成事。修改里面的配置文件里面有说明。  DNS绑定域名若希望使用域名IP：在Cloudflare中添加子域名（如best.yourdomain.zone.id），确保已挂靠到Cloudflare。在CfnatN中填写子域名、区域ID和全局API密钥。运行工具，优选IP将自动绑定到子域名，专属优选域名。绑定后需等待生效",
-        "stars": 130,
+        "stars": 132,
         "language": "Shell",
         "url": "https://github.com/onlyno999/cfnatddns",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-07-19T09:20:03Z",
-        "updated_at": "2026-12-04T15:40:22Z",
+        "updated_at": "2026-12-09T01:03:34Z",
         "starred_at": "2025-06-10T17:04:30Z"
       },
       "summary": {
@@ -36485,7 +36485,7 @@
         "name": "CloudPaste",
         "owner": "ling-drag0n",
         "description": "🌩️ Serverless 自托管的文件管理与文本分享工具/网盘，支持多存储聚合管理和WebDAV 服务挂载。兼容 S3、WebDAV、OneDrive、Google Drive、Telegram、HF、GitHub 等。内置   Markdown 编辑器、30+文件格式预览。支持 Cloudflare Workers 或 Docker 部署。",
-        "stars": 2742,
+        "stars": 2745,
         "language": "JavaScript",
         "url": "https://github.com/ling-drag0n/CloudPaste",
         "homepage": "https://doc.cloudpaste.qzz.io",
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-07T23:26:58Z",
+        "updated_at": "2026-12-09T19:30:14Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -36529,13 +36529,13 @@
         "name": "domain-check-new",
         "owner": "lbjxr",
         "description": "这是一个简洁高效的域名可视化展示面板，基于Cloudflare Workers构建。它提供了一个直观的界面，让用户能够一目了然地查看他们域名的状态、注册商、注册日期、过期日期和使用进度，并可在到期前通过TG机器人向用户推送通知。",
-        "stars": 403,
+        "stars": 404,
         "language": "JavaScript",
         "url": "https://github.com/lbjxr/domain-check-new",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-29T06:42:17Z",
-        "updated_at": "2026-12-08T15:30:17Z",
+        "updated_at": "2026-12-09T01:03:32Z",
         "starred_at": "2025-06-09T15:28:24Z"
       },
       "summary": {
@@ -36697,13 +36697,13 @@
         "name": "sublink-worker",
         "owner": "qqzwqq",
         "description": "无需服务器，一键部署，快速使用自建节点分享URL进行订阅转换，提供灵活的自定义选项，支持SingBox/Clash/V2Ray/Xray",
-        "stars": 427,
+        "stars": 428,
         "language": "JavaScript",
         "url": "https://github.com/qqzwqq/sublink-worker",
         "homepage": "https://sublink-worker.sageer.me/",
         "topics": [],
         "pushed_at": "2026-12-04T22:41:58Z",
-        "updated_at": "2026-12-08T15:30:16Z",
+        "updated_at": "2026-12-09T01:03:32Z",
         "starred_at": "2025-06-08T09:23:40Z"
       },
       "summary": {
@@ -37022,7 +37022,7 @@
         "url": "https://github.com/secdiiii/CloudFlare-ImgBed",
         "homepage": "https://cfbed.1314883.xyz",
         "topics": [],
-        "pushed_at": "2026-09-28T04:43:03Z",
+        "pushed_at": "2026-12-09T07:05:52Z",
         "updated_at": "2026-12-08T15:30:17Z",
         "starred_at": "2025-06-07T21:41:12Z"
       },
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 876,
+        "stars": 878,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-08T16:52:10Z",
+        "updated_at": "2026-12-09T18:28:40Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37348,13 +37348,13 @@
         "name": "sign-in-webHost",
         "owner": "he-zhenpeng",
         "description": "WebHostMost 保活脚本旨在自动登录 WebHostMost 客户区，定期检查账户的剩余时间，并通过 Telegram 机器人发送通知，提醒账户的保活状态和剩余时间。此脚本可自动化保活操作，帮助您避免账户被删除，并且提供清晰的通知，确保您及时处理。",
-        "stars": 182,
+        "stars": 183,
         "language": "Python",
         "url": "https://github.com/he-zhenpeng/sign-in-webHost",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-07-02T06:54:08Z",
-        "updated_at": "2026-12-04T15:40:21Z",
+        "updated_at": "2026-12-09T01:03:34Z",
         "starred_at": "2025-06-07T10:15:51Z"
       },
       "summary": {
@@ -37382,13 +37382,13 @@
         "name": "uni-pagination",
         "owner": "taoganio",
         "description": "Uni Pagination 是一个基于 Java 的通用分页框架，它通过抽象化的设计，为不同数据源提供统一的分页查询接口。框架采用模块化架构，现目前集成 JDBC、Mybatis、MongoDB、Elasticsearch 等多种数据源，并提供了灵活的扩展机制。",
-        "stars": 191,
+        "stars": 190,
         "language": "Java",
         "url": "https://github.com/taoganio/uni-pagination",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-12T03:08:34Z",
-        "updated_at": "2026-12-07T12:13:18Z",
+        "updated_at": "2026-12-09T11:51:47Z",
         "starred_at": "2025-06-07T09:58:10Z"
       },
       "summary": {
@@ -37482,14 +37482,14 @@
         "full_name": "Yoan98/Ncurator",
         "name": "Ncurator",
         "owner": "Yoan98",
-        "description": "馆长（NCurator）｜本地办公与视频创作剪辑的 AI 助手",
-        "stars": 490,
+        "description": "馆长｜📄办公， 🎬剪辑，写代码，处理电脑大小事的AI助手",
+        "stars": 491,
         "language": "TypeScript",
         "url": "https://github.com/Yoan98/Ncurator",
         "homepage": "https://www.guanzhangai.cn/zh",
         "topics": [],
-        "pushed_at": "2026-12-07T10:11:27Z",
-        "updated_at": "2026-12-08T07:58:56Z",
+        "pushed_at": "2026-12-09T06:50:50Z",
+        "updated_at": "2026-12-09T07:16:24Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
       "summary": {
@@ -37676,7 +37676,7 @@
           "vue",
           "weaviate"
         ],
-        "pushed_at": "2026-12-08T13:06:24Z",
+        "pushed_at": "2026-12-09T13:30:35Z",
         "updated_at": "2026-12-08T13:25:30Z",
         "starred_at": "2025-11-09T06:43:19Z"
       },
@@ -37805,7 +37805,7 @@
         "name": "ZeroCat",
         "owner": "Moonrend",
         "description": "ZeroCat 零猫社区 | ZeroCat Community",
-        "stars": 341,
+        "stars": 342,
         "language": "JavaScript",
         "url": "https://github.com/Moonrend/ZeroCat",
         "homepage": "https://zerocat.dev",
@@ -37815,7 +37815,7 @@
           "scratch"
         ],
         "pushed_at": "2026-11-27T17:39:56Z",
-        "updated_at": "2026-12-03T12:21:02Z",
+        "updated_at": "2026-12-09T08:04:40Z",
         "starred_at": "2025-09-18T13:15:24Z"
       },
       "summary": {
@@ -38072,7 +38072,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-06-16T15:48:58Z",
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     "flechazo-crushed/webmeta-cli": {
       "metadata": {
@@ -38096,7 +38096,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-05-05T02:47:54Z",
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     "fastbyte19/terraform-docker-postgresql": {
       "metadata": {
@@ -38187,7 +38187,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-07-27T10:33:47Z",
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     "fastbyte18/Solana-NFT-Marketplace-by-CandyMachine": {
       "metadata": {
@@ -38230,7 +38230,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-11-21T01:15:31Z",
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     "4pwn/CERBERUS-OPSCT": {
       "metadata": {
@@ -38259,7 +38259,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-08-11T07:51:54Z",
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     "4pwn/NXJS-ARCH": {
       "metadata": {
@@ -38309,7 +38309,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-10-15T21:53:03Z",
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     "hixtty/domain-manage": {
       "metadata": {
@@ -38333,7 +38333,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-12-04T02:14:09Z",
-      "updated_at": "2026-12-08"
+      "updated_at": "2026-12-09"
     },
     "tiouoo/archive": {
       "metadata": {
