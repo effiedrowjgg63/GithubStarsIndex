@@ -1,6 +1,6 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2026-12-12 01:21 UTC · Total: 173
+> Updated: 2026-12-12 23:55 UTC · Total: 173
 
 ---
 
@@ -25,7 +25,7 @@
 - [[#DigitalPlatDev/FreeDomain|DigitalPlatDev/FreeDomain]]
 - [[#Taocrypt/LinkPass|Taocrypt/LinkPass]]
 - [[#Haohao-end/GPT-2-Based-Medical-Dialogue-System|Haohao-end/GPT-2-Based-Medical-Dialogue-System]]
-- [[#4pwn/NXJS-ARCH|4pwn/NXJS-ARCH]]
+- [[#s2rn/webtoon-cve-access-layer|s2rn/webtoon-cve-access-layer]]
 - [[#hixtty/moemail-telegram-bot|hixtty/moemail-telegram-bot]]
 - [[#omegacosss/omega|omegacosss/omega]]
 - [[#Decade-qiu/Go2NetSpectra|Decade-qiu/Go2NetSpectra]]
@@ -34,7 +34,7 @@
 - [[#artsakenos/Whisperer|artsakenos/Whisperer]]
 - [[#AIR-hl/llm-interview-code|AIR-hl/llm-interview-code]]
 - [[#Deyweaver/DeyWeaver|Deyweaver/DeyWeaver]]
-- [[#4pwn/CERBERUS-OPSCT|4pwn/CERBERUS-OPSCT]]
+- [[#s2rn/rust-cerberus-cli|s2rn/rust-cerberus-cli]]
 - [[#artsakenos/BrowserMcWingspan|artsakenos/BrowserMcWingspan]]
 - [[#Qpu523/MA-SST-DDPG-framework|Qpu523/MA-SST-DDPG-framework]]
 - [[#XiangyuFan17/p6s|XiangyuFan17/p6s]]
@@ -194,7 +194,7 @@
 ## MayDay-wpf/snow-cli
 
 > [!info]
-> ⭐ 1,073 · TypeScript · 2026-12-09T00:30:00Z  
+> ⭐ 1,074 · TypeScript · 2026-12-12T07:09:40Z  
 > [GitHub](https://github.com/MayDay-wpf/snow-cli)  
 > `#AI 智能体` `#Code Automation` `#Terminal Tool` `#ai` `#ai-agents` `#ai-coding` 
 > Snow AI CLI is an agentic coding tool for the terminal, enabling intelligent code generation, vulnerability scanning, and async task management. With command injection, sub-agent configuration, and hook automation, it offers a customizable AI-driven development workflow for building, reviewing, and optimizing code efficiently.
@@ -332,7 +332,7 @@
 ## Moonrend/Classworks
 
 > [!info]
-> ⭐ 344 · Vue · 2026-12-10T14:08:37Z  
+> ⭐ 346 · Vue · 2026-12-12T13:40:38Z  
 > [GitHub](https://github.com/Moonrend/Classworks) · [Website](https://cs.houlang.cloud)  
 > `#Classroom Management` `#EdTech` `#Web Application` `#edu` `#education` `#educational` `#educational-project` `#educational-software` 
 > Classworks is a classroom display tool designed for managing assignments on large screens. Built with Node.js and pnpm, it offers a clean web interface for teachers to publish tasks and track student progress in real time, enhancing classroom engagement.
@@ -342,7 +342,7 @@
 ## Chevey339/kelivo
 
 > [!info]
-> ⭐ 4,974 · Dart · 2026-12-11T17:09:03Z  
+> ⭐ 4,991 · Dart · 2026-12-12T23:24:14Z  
 > [GitHub](https://github.com/Chevey339/kelivo) · [Website](https://kelivo.psycheas.top)  
 > `#AI 智能体` `#Cross-Platform` `#Flutter` `#ai` `#android` `#chatbot` `#chatbox` `#flutter` `#flutter-apps` `#harmony` `#harmonyos` `#ios` `#llm` `#openharmony` 
 > Kelivo is a cross-platform LLM chat client built with Flutter, supporting mobile (Android/iOS/Harmony) and desktop (Windows/macOS/Linux). It features modern Material You design, multi-language support, integration with major AI providers, MCP tools, web search, TTS, Markdown rendering, and custom fonts for an intelligent conversational experience.
@@ -352,7 +352,7 @@
 ## DigitalPlatDev/FreeDomain
 
 > [!info]
-> ⭐ 210,870 · Markdown · 2026-12-12T01:20:33Z  
+> ⭐ 210,961 · Markdown · 2026-12-12T23:52:49Z  
 > [GitHub](https://github.com/DigitalPlatDev/FreeDomain) · [Website](https://dashboard.digitalplat.org)  
 > `#Digital Identity` `#Domain Service` `#Free Domain` `#digitalplat` `#dns` `#dns-tutorial` `#documentation` `#domain` `#domain-platform` `#domain-registration` `#domainname` `#domains` `#education` `#free` `#free-domain` `#freedomain` `#internet-infrastructure` `#nameserver` 
 > DigitalPlat FreeDomain offers free domain registration for individuals and organizations with exclusive extensions like .DPDNS.ORG and .US.KG. Built and maintained by Edward Hsing, founder of DigitalPlat Foundation, it integrates seamlessly with popular DNS providers such as Cloudflare. With over 400,000 domains registered, it empowers users to establish a digital presence at zero cost, promoting open access to the web.
@@ -362,7 +362,7 @@
 ## Taocrypt/LinkPass
 
 > [!info]
-> ⭐ 102 · SCSS · 2026-12-03T12:21:44Z  
+> ⭐ 103 · SCSS · 2026-12-12T11:57:36Z  
 > [GitHub](https://github.com/Taocrypt/LinkPass)  
 > `#Anti-Redirect API` `#Link Generator` `#Web Tool` 
 > LinkPass is a GitHub Pages-based tool for generating anti-redirection (anti-fang-hong) links for QQ and WeChat, leveraging the native anti-blocking properties of github.io domains. It features password protection, intelligent environment detection (adapting to in-app or browser contexts), a responsive UI, and cross-platform compatibility for secure link sharing.
@@ -379,13 +379,14 @@
 > <sub>A medical question-answering system built on the GPT-2 language model, fine-tuned on a large corpus of doctor-patient dialogues. The system supports multi-turn conversations and provides both command-line and web-based interfaces for interaction.</sub>
 
 ---
-## 4pwn/NXJS-ARCH
+## s2rn/webtoon-cve-access-layer
 
 > [!info]
-> ⭐ 389 · JavaScript · 2026-12-08T15:30:18Z  
-> [GitHub](https://github.com/4pwn/NXJS-ARCH)  
-> `#architecture` `#docs` `#next-auth` 
-> 暂无描述。
+> ⭐ 390 · N/A · 2026-12-12T18:29:53Z  
+> [GitHub](https://github.com/s2rn/webtoon-cve-access-layer)  
+> 
+> Generation failed
+> <sub>아카이브  로그인 없이 무료 웹툰 이용</sub>
 
 ---
 ## hixtty/moemail-telegram-bot
@@ -467,13 +468,14 @@
 > <sub>AI-powered task planner to structure your day with smart scheduling.</sub>
 
 ---
-## 4pwn/CERBERUS-OPSCT
+## s2rn/rust-cerberus-cli
 
 > [!info]
-> ⭐ 152 · Rust · 2026-12-03T12:21:35Z  
-> [GitHub](https://github.com/4pwn/CERBERUS-OPSCT)  
-> `#cli-app` `#cybersecurity` `#linux` `#tools` 
+> ⭐ 153 · Rust · 2026-12-12T17:38:45Z  
+> [GitHub](https://github.com/s2rn/rust-cerberus-cli)  
+> 
 > Generation failed
+> <sub>CLI 사이버 보안 도구</sub>
 
 ---
 ## artsakenos/BrowserMcWingspan
@@ -1250,7 +1252,7 @@
 ## kadidalax/cf-vps-monitor
 
 > [!info]
-> ⭐ 941 · TypeScript · 2026-12-09T14:15:41Z  
+> ⭐ 942 · TypeScript · 2026-12-12T14:58:26Z  
 > [GitHub](https://github.com/kadidalax/cf-vps-monitor)  
 > `#Cloudflare Worker` `#DevOps Automation` `#Server Monitoring` 
 > A lightweight VPS probe and website monitoring panel built on Cloudflare Workers and D1 database, deployable without a dedicated server. It enables real-time server status collection, website uptime checks, responsive UI, admin dashboard, Telegram alerts, and customizable themes.
@@ -1320,7 +1322,7 @@
 ## tbphp/gpt-load
 
 > [!info]
-> ⭐ 7,260 · Go · 2026-12-11T23:00:36Z  
+> ⭐ 7,259 · Go · 2026-12-12T12:32:15Z  
 > [GitHub](https://github.com/tbphp/gpt-load) · [Website](https://gpt-load.com)  
 > `#AI Proxy` `#API Gateway` `#Key Management` `#Load Balancing` `#ai-gateway` `#anthropic` `#api-gateway` `#claude` `#claude-code` `#codex` `#gemini` `#gin` `#go` `#golang` `#llm` `#llm-gateway` `#load-balancer` `#openai` `#self-hosted` 
 > GPT-Load is a high-performance, enterprise-grade transparent proxy service for AI APIs, designed for developers and enterprises integrating multiple AI services. Built with Go, it features intelligent key rotation, load balancing, automatic failure recovery, hot-reload configuration, and comprehensive monitoring. Supports OpenAI, Google Gemini, and Anthropic Claude APIs with a Vue 3 management interface.
@@ -1499,7 +1501,7 @@
 ## drl990114/MarkFlowy
 
 > [!info]
-> ⭐ 2,465 · TypeScript · 2026-12-11T10:40:36Z  
+> ⭐ 2,466 · TypeScript · 2026-12-12T08:52:20Z  
 > [GitHub](https://github.com/drl990114/MarkFlowy) · [Website](https://www.markflowy.cc)  
 > `#AI 智能体` `#Markdown Editor` `#桌面应用` `#ai` `#chatgpt` `#cross-platform` `#deepseek` `#editor` `#linux-app` `#local-first` `#macos-app` `#markdown` `#markdowneditor` `#notes-app` `#reactjs` `#rust-lang` `#tauri` `#typescript` `#windows-app` 
 > MarkFlowy is a modern, intelligent Markdown editor built with Tauri for lightweight performance (<20MB). It features integrated AI (Copilot, translation, summarization), multi-mode editing (source/WYSIWYG), Prosemirror core, custom themes, and cross-platform support. Designed for efficient writing, document management, and content creation.
@@ -1575,7 +1577,7 @@
 ## ling-drag0n/CloudPaste
 
 > [!info]
-> ⭐ 2,746 · JavaScript · 2026-12-10T15:50:50Z  
+> ⭐ 2,747 · JavaScript · 2026-12-12T22:16:53Z  
 > [GitHub](https://github.com/ling-drag0n/CloudPaste) · [Website](https://doc.cloudpaste.qzz.io)  
 > `#File Management` `#Multi-Storage Integration` `#Serverless Architecture` `#cloudflare` `#cloudflare-workers` `#docker` `#file-browser` `#huggingface` `#markdown` `#onedrive` `#s3` `#telegram` `#telegrambot` `#webdav` 
 > CloudPaste is a serverless file management and text sharing tool built on Cloudflare Workers, supporting multi-storage aggregation (S3, WebDAV, OneDrive, Google Drive, etc.), online preview for 30+ file formats, and WebDAV mounting. It features an integrated Markdown editor with real-time preview and export to PDF/HTML, deployable via Docker or Cloudflare Workers.
@@ -1739,7 +1741,7 @@
 ## Dainoar/SuperAutoStudy
 
 > [!info]
-> ⭐ 888 · Java · 2026-12-11T08:30:29Z  
+> ⭐ 890 · Java · 2026-12-12T10:28:42Z  
 > [GitHub](https://github.com/Dainoar/SuperAutoStudy)  
 > `#AI-Powered Q&A` `#Education Automation` `#SpringBoot Microservices` `#java` `#llm` `#springboot` 
 > SuperAutoStudy is an open-source, self-deployable automation platform for Chaoxing Learning Platform, built on Spring Boot + Dubbo + RabbitMQ. It supports multi-speed video playback, auto-answering via a million-level Super Q&A database and AI models, with distributed task scheduling and Redis caching. Features Docker Compose deployment for ARM/x86.

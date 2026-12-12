@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12 01:21 UTC",
+  "last_updated": "2026-12-12 23:55 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7260,
+        "stars": 7259,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3118,8 +3118,8 @@
           "openai",
           "self-hosted"
         ],
-        "pushed_at": "2026-12-11T15:46:13Z",
-        "updated_at": "2026-12-11T23:00:36Z",
+        "pushed_at": "2026-12-12T11:57:15Z",
+        "updated_at": "2026-12-12T12:32:15Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -31324,7 +31324,7 @@
         "name": "snow-cli",
         "owner": "MayDay-wpf",
         "description": "Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.运行在终端的 AI 编程智能体，同时兼容 Deepseek、OpenAI、Gemini和Claude。",
-        "stars": 1073,
+        "stars": 1074,
         "language": "TypeScript",
         "url": "https://github.com/MayDay-wpf/snow-cli",
         "homepage": "",
@@ -31334,7 +31334,7 @@
           "ai-coding"
         ],
         "pushed_at": "2026-11-30T05:57:52Z",
-        "updated_at": "2026-12-09T00:30:00Z",
+        "updated_at": "2026-12-12T07:09:40Z",
         "starred_at": "2025-11-23T10:29:17Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 4974,
+        "stars": 4991,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31814,8 +31814,8 @@
           "llm",
           "openharmony"
         ],
-        "pushed_at": "2026-12-11T12:21:44Z",
-        "updated_at": "2026-12-11T17:09:03Z",
+        "pushed_at": "2026-12-12T12:47:50Z",
+        "updated_at": "2026-12-12T23:24:14Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 210870,
+        "stars": 210961,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-12T01:20:33Z",
+        "updated_at": "2026-12-12T23:52:49Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -31889,13 +31889,13 @@
         "name": "LinkPass",
         "owner": "Taocrypt",
         "description": "通过github.io域名实现QQ、微信防红接口",
-        "stars": 102,
+        "stars": 103,
         "language": "SCSS",
         "url": "https://github.com/Taocrypt/LinkPass",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-08-23T12:37:48Z",
-        "updated_at": "2026-12-03T12:21:44Z",
+        "updated_at": "2026-12-12T11:57:36Z",
         "starred_at": "2025-10-25T03:52:39Z"
       },
       "summary": {
@@ -33265,7 +33265,7 @@
           "vite",
           "vue"
         ],
-        "pushed_at": "2026-12-10T14:35:32Z",
+        "pushed_at": "2026-12-12T23:45:26Z",
         "updated_at": "2026-12-03T12:21:01Z",
         "starred_at": "2025-08-25T03:56:43Z"
       },
@@ -33582,7 +33582,7 @@
         "url": "https://github.com/cokice/japanese-analyzer",
         "homepage": "https://nihongodemo.howen.ink/",
         "topics": [],
-        "pushed_at": "2026-11-14T10:03:01Z",
+        "pushed_at": "2026-12-12T04:25:03Z",
         "updated_at": "2026-12-08T15:30:17Z",
         "starred_at": "2025-07-27T04:01:34Z"
       },
@@ -35315,13 +35315,13 @@
         "name": "cf-vps-monitor",
         "owner": "kadidalax",
         "description": "用cloudflare worker搭建的vps探针+网站检测 面板，部署简单，不需要服务器。",
-        "stars": 941,
+        "stars": 942,
         "language": "TypeScript",
         "url": "https://github.com/kadidalax/cf-vps-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-26T16:36:17Z",
-        "updated_at": "2026-12-09T14:15:41Z",
+        "updated_at": "2026-12-12T14:58:26Z",
         "starred_at": "2025-06-18T16:04:51Z"
       },
       "summary": {
@@ -36136,7 +36136,7 @@
         "name": "MarkFlowy",
         "owner": "drl990114",
         "description": "A high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing.",
-        "stars": 2465,
+        "stars": 2466,
         "language": "TypeScript",
         "url": "https://github.com/drl990114/MarkFlowy",
         "homepage": "https://www.markflowy.cc",
@@ -36158,8 +36158,8 @@
           "typescript",
           "windows-app"
         ],
-        "pushed_at": "2026-12-09T15:05:11Z",
-        "updated_at": "2026-12-11T10:40:36Z",
+        "pushed_at": "2026-12-12T16:36:33Z",
+        "updated_at": "2026-12-12T08:52:20Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
       "summary": {
@@ -36485,7 +36485,7 @@
         "name": "CloudPaste",
         "owner": "ling-drag0n",
         "description": "🌩️ Serverless 自托管的文件管理与文本分享工具/网盘，支持多存储聚合管理和WebDAV 服务挂载。兼容 S3、WebDAV、OneDrive、Google Drive、Telegram、HF、GitHub 等。内置   Markdown 编辑器、30+文件格式预览。支持 Cloudflare Workers 或 Docker 部署。",
-        "stars": 2746,
+        "stars": 2747,
         "language": "JavaScript",
         "url": "https://github.com/ling-drag0n/CloudPaste",
         "homepage": "https://doc.cloudpaste.qzz.io",
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-10T15:50:50Z",
+        "updated_at": "2026-12-12T22:16:53Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 888,
+        "stars": 890,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-11T08:30:29Z",
+        "updated_at": "2026-12-12T10:28:42Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37122,7 +37122,7 @@
         "url": "https://github.com/Mcxiaocaibug/AzureDreamWebsite",
         "homepage": "",
         "topics": [],
-        "pushed_at": "2026-11-28T11:56:22Z",
+        "pushed_at": "2026-12-12T10:09:00Z",
         "updated_at": "2026-12-08T15:30:16Z",
         "starred_at": "2025-06-07T12:29:47Z"
       },
@@ -37488,7 +37488,7 @@
         "url": "https://github.com/Yoan98/Ncurator",
         "homepage": "https://www.guanzhangai.cn/zh",
         "topics": [],
-        "pushed_at": "2026-12-11T08:42:35Z",
+        "pushed_at": "2026-12-12T02:45:47Z",
         "updated_at": "2026-12-11T09:39:47Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
@@ -37735,7 +37735,7 @@
         "name": "Classworks",
         "owner": "Moonrend",
         "description": "适用于班级大屏的作业板小工具",
-        "stars": 344,
+        "stars": 346,
         "language": "Vue",
         "url": "https://github.com/Moonrend/Classworks",
         "homepage": "https://cs.houlang.cloud",
@@ -37747,7 +37747,7 @@
           "educational-software"
         ],
         "pushed_at": "2026-10-02T13:21:06Z",
-        "updated_at": "2026-12-10T14:08:37Z",
+        "updated_at": "2026-12-12T13:40:38Z",
         "starred_at": "2025-11-08T17:12:03Z"
       },
       "summary": {
@@ -38356,6 +38356,54 @@
       },
       "pushed_at": "2026-10-18T05:53:57Z",
       "updated_at": "2026-10-18"
+    },
+    "s2rn/rust-cerberus-cli": {
+      "metadata": {
+        "full_name": "s2rn/rust-cerberus-cli",
+        "name": "rust-cerberus-cli",
+        "owner": "s2rn",
+        "description": "CLI 사이버 보안 도구",
+        "stars": 153,
+        "language": "Rust",
+        "url": "https://github.com/s2rn/rust-cerberus-cli",
+        "homepage": "",
+        "topics": [],
+        "pushed_at": "2026-12-12T06:00:58Z",
+        "updated_at": "2026-12-12T17:38:45Z",
+        "starred_at": "2025-09-26T15:10:47Z"
+      },
+      "summary": {
+        "zh": "生成失败",
+        "en": "Generation failed",
+        "tags_zh": [],
+        "tags_en": []
+      },
+      "pushed_at": "2026-12-12T06:00:58Z",
+      "updated_at": "2026-12-12"
+    },
+    "s2rn/webtoon-cve-access-layer": {
+      "metadata": {
+        "full_name": "s2rn/webtoon-cve-access-layer",
+        "name": "webtoon-cve-access-layer",
+        "owner": "s2rn",
+        "description": "아카이브  로그인 없이 무료 웹툰 이용",
+        "stars": 390,
+        "language": "N/A",
+        "url": "https://github.com/s2rn/webtoon-cve-access-layer",
+        "homepage": "",
+        "topics": [],
+        "pushed_at": "2026-12-12T03:53:29Z",
+        "updated_at": "2026-12-12T18:29:53Z",
+        "starred_at": "2025-10-23T21:08:06Z"
+      },
+      "summary": {
+        "zh": "生成失败",
+        "en": "Generation failed",
+        "tags_zh": [],
+        "tags_en": []
+      },
+      "pushed_at": "2026-12-12T03:53:29Z",
+      "updated_at": "2026-12-12"
     }
   }
 }
