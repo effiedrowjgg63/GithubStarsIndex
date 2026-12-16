@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 03:37 UTC",
+  "last_updated": "2026-12-16 18:47 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7265,
+        "stars": 7269,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3119,7 +3119,7 @@
           "self-hosted"
         ],
         "pushed_at": "2026-12-14T04:41:32Z",
-        "updated_at": "2026-12-16T00:05:07Z",
+        "updated_at": "2026-12-16T12:13:37Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -4429,13 +4429,13 @@
         "name": "mcp-chrome",
         "owner": "hangwin",
         "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-        "stars": 12590,
+        "stars": 12595,
         "language": "TypeScript",
         "url": "https://github.com/hangwin/mcp-chrome",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-01-06T13:05:39Z",
-        "updated_at": "2026-12-16T02:42:32Z",
+        "updated_at": "2026-12-16T12:13:54Z",
         "starred_at": "2025-08-25T14:40:10Z"
       },
       "summary": {
@@ -31656,7 +31656,7 @@
         "name": "WHartTest",
         "owner": "MGdaasLab",
         "description": "WHartTest 是一款AI驱动的测试自动化平台，实现从需求到可执行测试用例的自动化生成与管理，帮助测试团队提升效率与覆盖率。 (WHartTest is an AI-driven test automation platform that automates the generation and management of executable test cases from requirements, helping testing teams improve efficiency and coverage.)",
-        "stars": 1118,
+        "stars": 1119,
         "language": "Python",
         "url": "https://github.com/MGdaasLab/WHartTest",
         "homepage": "https://wharttest.mgdaas.com/",
@@ -31669,7 +31669,7 @@
           "test-case-generation"
         ],
         "pushed_at": "2026-11-12T09:01:08Z",
-        "updated_at": "2026-12-16T01:18:18Z",
+        "updated_at": "2026-12-16T13:16:00Z",
         "starred_at": "2025-11-09T01:37:27Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 5026,
+        "stars": 5032,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31815,7 +31815,7 @@
           "openharmony"
         ],
         "pushed_at": "2026-12-15T08:51:42Z",
-        "updated_at": "2026-12-16T02:44:56Z",
+        "updated_at": "2026-12-16T17:40:03Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 211288,
+        "stars": 211377,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-16T03:34:12Z",
+        "updated_at": "2026-12-16T18:17:54Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -32149,7 +32149,7 @@
         "name": "llm-interview-code",
         "owner": "AIR-hl",
         "description": "LLM面试常见手撕合集",
-        "stars": 660,
+        "stars": 661,
         "language": "Jupyter Notebook",
         "url": "https://github.com/AIR-hl/llm-interview-code",
         "homepage": "",
@@ -32160,7 +32160,7 @@
           "lm"
         ],
         "pushed_at": "2026-06-19T14:22:10Z",
-        "updated_at": "2026-12-15T07:16:29Z",
+        "updated_at": "2026-12-16T10:52:53Z",
         "starred_at": "2025-10-02T04:30:36Z"
       },
       "summary": {
@@ -32218,7 +32218,7 @@
         "name": "DeyWeaver",
         "owner": "Deyweaver",
         "description": "AI-powered task planner to structure your day with smart scheduling.",
-        "stars": 373,
+        "stars": 374,
         "language": "TypeScript",
         "url": "https://github.com/Deyweaver/DeyWeaver",
         "homepage": "https://deyweaver.live",
@@ -32232,7 +32232,7 @@
           "task-manager"
         ],
         "pushed_at": "2026-09-01T19:47:37Z",
-        "updated_at": "2026-12-03T12:21:23Z",
+        "updated_at": "2026-12-16T14:25:23Z",
         "starred_at": "2025-10-01T19:28:45Z"
       },
       "summary": {
@@ -32643,13 +32643,13 @@
         "name": "LLM4WM",
         "owner": "PKU-PCNI",
         "description": "",
-        "stars": 512,
+        "stars": 513,
         "language": "Python",
         "url": "https://github.com/PKU-PCNI/LLM4WM",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-03-20T12:43:19Z",
-        "updated_at": "2026-12-15T01:42:05Z",
+        "updated_at": "2026-12-16T12:22:22Z",
         "starred_at": "2025-09-18T13:29:59Z"
       },
       "summary": {
@@ -33265,7 +33265,7 @@
           "vite",
           "vue"
         ],
-        "pushed_at": "2026-12-16T03:06:50Z",
+        "pushed_at": "2026-12-16T15:29:37Z",
         "updated_at": "2026-12-03T12:21:01Z",
         "starred_at": "2025-08-25T03:56:43Z"
       },
@@ -33623,7 +33623,7 @@
           "vscode",
           "vscode-extensions"
         ],
-        "pushed_at": "2026-12-15T22:40:24Z",
+        "pushed_at": "2026-12-16T07:01:54Z",
         "updated_at": "2026-12-08T15:30:16Z",
         "starred_at": "2025-07-26T17:07:22Z"
       },
@@ -34105,7 +34105,7 @@
         "name": "tg-voice-ai",
         "owner": "14790897",
         "description": "telegram voice chat ai bot with image generate",
-        "stars": 241,
+        "stars": 242,
         "language": "TypeScript",
         "url": "https://github.com/14790897/tg-voice-ai",
         "homepage": "https://t.me/tg_voice_ai_bot",
@@ -34116,7 +34116,7 @@
           "voice"
         ],
         "pushed_at": "2026-06-14T05:43:25Z",
-        "updated_at": "2026-12-03T12:21:13Z",
+        "updated_at": "2026-12-16T07:11:30Z",
         "starred_at": "2025-07-22T00:37:14Z"
       },
       "summary": {
@@ -34793,7 +34793,7 @@
           "self-evolving-agents",
           "workflow"
         ],
-        "pushed_at": "2026-12-15T10:52:51Z",
+        "pushed_at": "2026-12-16T05:26:17Z",
         "updated_at": "2026-12-15T07:36:36Z",
         "starred_at": "2025-06-20T12:41:29Z"
       },
@@ -36136,7 +36136,7 @@
         "name": "MarkFlowy",
         "owner": "drl990114",
         "description": "A high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing.",
-        "stars": 2474,
+        "stars": 2476,
         "language": "TypeScript",
         "url": "https://github.com/drl990114/MarkFlowy",
         "homepage": "https://www.markflowy.cc",
@@ -36159,7 +36159,7 @@
           "windows-app"
         ],
         "pushed_at": "2026-12-14T14:31:40Z",
-        "updated_at": "2026-12-15T12:50:32Z",
+        "updated_at": "2026-12-16T16:57:56Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
       "summary": {
@@ -36485,7 +36485,7 @@
         "name": "CloudPaste",
         "owner": "ling-drag0n",
         "description": "🌩️ Serverless 自托管的文件管理与文本分享工具/网盘，支持多存储聚合管理和WebDAV 服务挂载。兼容 S3、WebDAV、OneDrive、Google Drive、Telegram、HF、GitHub 等。内置   Markdown 编辑器、30+文件格式预览。支持 Cloudflare Workers 或 Docker 部署。",
-        "stars": 2750,
+        "stars": 2751,
         "language": "JavaScript",
         "url": "https://github.com/ling-drag0n/CloudPaste",
         "homepage": "https://doc.cloudpaste.qzz.io",
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-16T02:36:23Z",
+        "updated_at": "2026-12-16T11:57:16Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 896,
+        "stars": 901,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-16T02:16:09Z",
+        "updated_at": "2026-12-16T15:35:49Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37483,13 +37483,13 @@
         "name": "Ncurator",
         "owner": "Yoan98",
         "description": "馆长｜📄办公， 🎬剪辑，写代码，处理电脑大小事的AI助手",
-        "stars": 494,
+        "stars": 495,
         "language": "TypeScript",
         "url": "https://github.com/Yoan98/Ncurator",
         "homepage": "https://www.guanzhangai.cn/zh",
         "topics": [],
-        "pushed_at": "2026-12-16T02:49:46Z",
-        "updated_at": "2026-12-15T15:34:21Z",
+        "pushed_at": "2026-12-16T14:25:03Z",
+        "updated_at": "2026-12-16T06:38:11Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
       "summary": {
@@ -37676,7 +37676,7 @@
           "vue",
           "weaviate"
         ],
-        "pushed_at": "2026-12-16T03:35:46Z",
+        "pushed_at": "2026-12-16T04:31:30Z",
         "updated_at": "2026-12-14T15:35:02Z",
         "starred_at": "2025-11-09T06:43:19Z"
       },
@@ -38363,7 +38363,7 @@
         "name": "rust-cerberus-cli",
         "owner": "s2rn",
         "description": "CLI 사이버 보안 도구",
-        "stars": 196,
+        "stars": 199,
         "language": "Rust",
         "url": "https://github.com/s2rn/rust-cerberus-cli",
         "homepage": "",
@@ -38373,7 +38373,7 @@
           "toolchain"
         ],
         "pushed_at": "2026-12-15T19:14:04Z",
-        "updated_at": "2026-12-16T00:35:42Z",
+        "updated_at": "2026-12-16T17:40:07Z",
         "starred_at": "2025-09-26T15:10:47Z"
       },
       "summary": {
