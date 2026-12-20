@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 13:59 UTC",
+  "last_updated": "2026-12-20 14:14 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7274,
+        "stars": 7275,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3118,8 +3118,8 @@
           "openai",
           "self-hosted"
         ],
-        "pushed_at": "2026-12-19T02:29:16Z",
-        "updated_at": "2026-12-19T10:25:38Z",
+        "pushed_at": "2026-12-20T10:51:23Z",
+        "updated_at": "2026-12-20T06:29:55Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -4429,13 +4429,13 @@
         "name": "mcp-chrome",
         "owner": "hangwin",
         "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-        "stars": 12602,
+        "stars": 12601,
         "language": "TypeScript",
         "url": "https://github.com/hangwin/mcp-chrome",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-01-06T13:05:39Z",
-        "updated_at": "2026-12-19T12:30:58Z",
+        "updated_at": "2026-12-20T08:15:43Z",
         "starred_at": "2025-08-25T14:40:10Z"
       },
       "summary": {
@@ -31333,7 +31333,7 @@
           "ai-agents",
           "ai-coding"
         ],
-        "pushed_at": "2026-12-13T06:30:26Z",
+        "pushed_at": "2026-12-20T10:55:36Z",
         "updated_at": "2026-12-15T06:56:40Z",
         "starred_at": "2025-11-23T10:29:17Z"
       },
@@ -31567,7 +31567,7 @@
         "name": "freephdlabor",
         "owner": "ltjed",
         "description": "freephdlabor: customizing personalized multiagent systems that researchs 24/7 on your own scientific problem",
-        "stars": 725,
+        "stars": 726,
         "language": "Python",
         "url": "https://github.com/ltjed/freephdlabor",
         "homepage": "https://freephdlabor.github.io/",
@@ -31579,7 +31579,7 @@
           "research-automation"
         ],
         "pushed_at": "2026-09-03T18:28:58Z",
-        "updated_at": "2026-12-15T06:13:13Z",
+        "updated_at": "2026-12-19T23:38:05Z",
         "starred_at": "2025-11-09T08:28:04Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 5066,
+        "stars": 5102,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31814,8 +31814,8 @@
           "llm",
           "openharmony"
         ],
-        "pushed_at": "2026-12-15T08:51:42Z",
-        "updated_at": "2026-12-19T13:32:37Z",
+        "pushed_at": "2026-12-20T05:57:33Z",
+        "updated_at": "2026-12-20T13:44:47Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 211716,
+        "stars": 211848,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-19T13:28:51Z",
+        "updated_at": "2026-12-20T14:11:56Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -32149,7 +32149,7 @@
         "name": "llm-interview-code",
         "owner": "AIR-hl",
         "description": "LLM面试常见手撕合集",
-        "stars": 660,
+        "stars": 661,
         "language": "Jupyter Notebook",
         "url": "https://github.com/AIR-hl/llm-interview-code",
         "homepage": "",
@@ -32160,7 +32160,7 @@
           "lm"
         ],
         "pushed_at": "2026-06-19T14:22:10Z",
-        "updated_at": "2026-12-17T08:09:33Z",
+        "updated_at": "2026-12-20T03:10:41Z",
         "starred_at": "2025-10-02T04:30:36Z"
       },
       "summary": {
@@ -32897,13 +32897,13 @@
         "name": "NewsFocus",
         "owner": "benjiann",
         "description": "a web news focus",
-        "stars": 292,
+        "stars": 293,
         "language": "JavaScript",
         "url": "https://github.com/benjiann/NewsFocus",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-08-25T02:10:18Z",
-        "updated_at": "2026-12-17T08:09:33Z",
+        "updated_at": "2026-12-19T18:42:13Z",
         "starred_at": "2025-09-17T23:59:23Z"
       },
       "summary": {
@@ -32929,13 +32929,13 @@
         "name": "shuprophet",
         "owner": "William-Liwei",
         "description": "SHU Prophet - A New Generation of time series intelligent analysis and decision-making platform",
-        "stars": 260,
+        "stars": 261,
         "language": "JavaScript",
         "url": "https://github.com/William-Liwei/shuprophet",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-11-30T11:39:54Z",
-        "updated_at": "2026-12-17T08:09:33Z",
+        "updated_at": "2026-12-19T23:37:53Z",
         "starred_at": "2025-09-07T19:23:50Z"
       },
       "summary": {
@@ -33265,7 +33265,7 @@
           "vite",
           "vue"
         ],
-        "pushed_at": "2026-12-19T13:57:54Z",
+        "pushed_at": "2026-12-20T14:10:55Z",
         "updated_at": "2026-12-03T12:21:01Z",
         "starred_at": "2025-08-25T03:56:43Z"
       },
@@ -33294,13 +33294,13 @@
         "name": "Elkindy-Frontend-ENIGMA",
         "owner": "MoezBenHassen",
         "description": "",
-        "stars": 309,
+        "stars": 310,
         "language": "N/A",
         "url": "https://github.com/MoezBenHassen/Elkindy-Frontend-ENIGMA",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-19T15:59:46Z",
-        "updated_at": "2026-12-17T08:09:32Z",
+        "updated_at": "2026-12-20T10:49:05Z",
         "starred_at": "2025-08-24T19:35:57Z"
       },
       "summary": {
@@ -33326,13 +33326,13 @@
         "name": "ccfonline",
         "owner": "William-Liwei",
         "description": "CCF Online is an online query platform focusing on academic conferences and periodicals in the computer field.",
-        "stars": 281,
+        "stars": 282,
         "language": "JavaScript",
         "url": "https://github.com/William-Liwei/ccfonline",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-18T14:07:27Z",
-        "updated_at": "2026-12-17T08:09:32Z",
+        "updated_at": "2026-12-20T01:28:56Z",
         "starred_at": "2025-08-24T16:30:59Z"
       },
       "summary": {
@@ -33623,7 +33623,7 @@
           "vscode",
           "vscode-extensions"
         ],
-        "pushed_at": "2026-12-19T10:06:52Z",
+        "pushed_at": "2026-12-20T10:18:27Z",
         "updated_at": "2026-12-18T09:24:05Z",
         "starred_at": "2025-07-26T17:07:22Z"
       },
@@ -33900,7 +33900,7 @@
         "name": "Awesome-xiaohongshu-download-Tools",
         "owner": "zhugezifang",
         "description": "2027年6款小红书图片视频无水印下载工具推荐",
-        "stars": 287,
+        "stars": 288,
         "language": "N/A",
         "url": "https://github.com/zhugezifang/Awesome-xiaohongshu-download-Tools",
         "homepage": "https://www.xhs-download.org/zh",
@@ -33912,7 +33912,7 @@
           "xiaohongshu-scraper"
         ],
         "pushed_at": "2026-12-14T06:58:43Z",
-        "updated_at": "2026-12-19T05:47:14Z",
+        "updated_at": "2026-12-19T19:01:45Z",
         "starred_at": "2025-07-23T07:04:15Z"
       },
       "summary": {
@@ -34305,13 +34305,13 @@
         "name": "eat-what",
         "owner": "AkkoSpace",
         "description": "尝试解决“吃什么”这个世纪难题",
-        "stars": 307,
+        "stars": 308,
         "language": "TypeScript",
         "url": "https://github.com/AkkoSpace/eat-what",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-11T01:12:49Z",
-        "updated_at": "2026-12-17T08:09:32Z",
+        "updated_at": "2026-12-20T06:15:18Z",
         "starred_at": "2025-07-21T12:29:07Z"
       },
       "summary": {
@@ -34793,7 +34793,7 @@
           "self-evolving-agents",
           "workflow"
         ],
-        "pushed_at": "2026-12-18T09:47:07Z",
+        "pushed_at": "2026-12-20T12:34:42Z",
         "updated_at": "2026-12-19T01:01:25Z",
         "starred_at": "2025-06-20T12:41:29Z"
       },
@@ -35315,13 +35315,13 @@
         "name": "cf-vps-monitor",
         "owner": "kadidalax",
         "description": "用cloudflare worker搭建的vps探针+网站检测 面板，部署简单，不需要服务器。",
-        "stars": 944,
+        "stars": 949,
         "language": "TypeScript",
         "url": "https://github.com/kadidalax/cf-vps-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-26T16:36:17Z",
-        "updated_at": "2026-12-18T17:20:08Z",
+        "updated_at": "2026-12-20T10:50:51Z",
         "starred_at": "2025-06-18T16:04:51Z"
       },
       "summary": {
@@ -36008,13 +36008,13 @@
         "name": "EnergyPatchTST",
         "owner": "William-Liwei",
         "description": "This is an official implementation of \"EnergyPatchTST: Multi-scale Time Series Transformers with Uncertainty Estimation for Energy Forecasting\".",
-        "stars": 371,
+        "stars": 372,
         "language": "Python",
         "url": "https://github.com/William-Liwei/EnergyPatchTST",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-07-27T03:22:26Z",
-        "updated_at": "2026-12-17T08:09:31Z",
+        "updated_at": "2026-12-19T20:32:18Z",
         "starred_at": "2025-06-11T02:38:39Z"
       },
       "summary": {
@@ -36158,7 +36158,7 @@
           "typescript",
           "windows-app"
         ],
-        "pushed_at": "2026-12-19T13:06:15Z",
+        "pushed_at": "2026-12-20T06:47:40Z",
         "updated_at": "2026-12-19T13:06:21Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-19T11:23:26Z",
+        "updated_at": "2026-12-20T08:47:24Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 913,
+        "stars": 914,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-19T09:16:46Z",
+        "updated_at": "2026-12-19T17:05:21Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37488,7 +37488,7 @@
         "url": "https://github.com/Yoan98/Ncurator",
         "homepage": "https://www.guanzhangai.cn/zh",
         "topics": [],
-        "pushed_at": "2026-12-19T09:18:07Z",
+        "pushed_at": "2026-12-20T12:13:49Z",
         "updated_at": "2026-12-19T07:23:56Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
@@ -38072,7 +38072,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-06-16T15:48:58Z",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-20"
     },
     "flechazo-crushed/webmeta-cli": {
       "metadata": {
@@ -38096,7 +38096,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-05-05T02:47:54Z",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-20"
     },
     "fastbyte19/terraform-docker-postgresql": {
       "metadata": {
@@ -38187,7 +38187,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-07-27T10:33:47Z",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-20"
     },
     "fastbyte18/Solana-NFT-Marketplace-by-CandyMachine": {
       "metadata": {
@@ -38230,7 +38230,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-11-21T01:15:31Z",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-20"
     },
     "4pwn/CERBERUS-OPSCT": {
       "metadata": {
@@ -38309,7 +38309,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-10-15T21:53:03Z",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-20"
     },
     "hixtty/domain-manage": {
       "metadata": {
@@ -38333,7 +38333,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-12-04T02:14:09Z",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-20"
     },
     "tiouoo/archive": {
       "metadata": {
@@ -38407,7 +38407,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-12T03:53:29Z",
-      "updated_at": "2026-12-19"
+      "updated_at": "2026-12-20"
     },
     "s2rn/cerberust": {
       "metadata": {
@@ -38415,7 +38415,7 @@
         "name": "cerberust",
         "owner": "s2rn",
         "description": "CLI 사이버 보안 도구",
-        "stars": 220,
+        "stars": 222,
         "language": "Rust",
         "url": "https://github.com/s2rn/cerberust",
         "homepage": "",
@@ -38424,8 +38424,8 @@
           "rust-cli",
           "toolchain"
         ],
-        "pushed_at": "2026-12-19T13:14:46Z",
-        "updated_at": "2026-12-19T13:11:04Z",
+        "pushed_at": "2026-12-19T18:53:23Z",
+        "updated_at": "2026-12-20T11:18:47Z",
         "starred_at": "2025-09-26T15:10:47Z"
       },
       "summary": {
@@ -38434,8 +38434,8 @@
         "tags_zh": [],
         "tags_en": []
       },
-      "pushed_at": "2026-12-19T13:14:46Z",
-      "updated_at": "2026-12-19"
+      "pushed_at": "2026-12-19T18:53:23Z",
+      "updated_at": "2026-12-20"
     }
   }
 }
