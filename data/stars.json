@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 14:14 UTC",
+  "last_updated": "2026-12-21 17:46 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7275,
+        "stars": 7277,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3118,8 +3118,8 @@
           "openai",
           "self-hosted"
         ],
-        "pushed_at": "2026-12-20T10:51:23Z",
-        "updated_at": "2026-12-20T06:29:55Z",
+        "pushed_at": "2026-12-21T03:13:31Z",
+        "updated_at": "2026-12-21T13:03:37Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -4429,13 +4429,13 @@
         "name": "mcp-chrome",
         "owner": "hangwin",
         "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-        "stars": 12601,
+        "stars": 12603,
         "language": "TypeScript",
         "url": "https://github.com/hangwin/mcp-chrome",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-01-06T13:05:39Z",
-        "updated_at": "2026-12-20T08:15:43Z",
+        "updated_at": "2026-12-21T14:24:01Z",
         "starred_at": "2025-08-25T14:40:10Z"
       },
       "summary": {
@@ -31424,7 +31424,7 @@
         "name": "SmartStashDB",
         "owner": "Johonsoy",
         "description": "A High-Performance Key-Value Store",
-        "stars": 334,
+        "stars": 335,
         "language": "Go",
         "url": "https://github.com/Johonsoy/SmartStashDB",
         "homepage": "",
@@ -31435,7 +31435,7 @@
           "write-ahead-logging"
         ],
         "pushed_at": "2025-05-22T13:38:05Z",
-        "updated_at": "2026-12-17T08:09:30Z",
+        "updated_at": "2026-12-21T00:33:43Z",
         "starred_at": "2025-11-21T20:03:42Z"
       },
       "summary": {
@@ -31656,7 +31656,7 @@
         "name": "WHartTest",
         "owner": "MGdaasLab",
         "description": "WHartTest 是一款AI驱动的测试自动化平台，实现从需求到可执行测试用例的自动化生成与管理，帮助测试团队提升效率与覆盖率。 (WHartTest is an AI-driven test automation platform that automates the generation and management of executable test cases from requirements, helping testing teams improve efficiency and coverage.)",
-        "stars": 1121,
+        "stars": 1122,
         "language": "Python",
         "url": "https://github.com/MGdaasLab/WHartTest",
         "homepage": "https://wharttest.mgdaas.com/",
@@ -31669,7 +31669,7 @@
           "test-case-generation"
         ],
         "pushed_at": "2026-11-12T09:01:08Z",
-        "updated_at": "2026-12-18T13:35:30Z",
+        "updated_at": "2026-12-21T01:06:55Z",
         "starred_at": "2025-11-09T01:37:27Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 5102,
+        "stars": 5131,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31815,7 +31815,7 @@
           "openharmony"
         ],
         "pushed_at": "2026-12-20T05:57:33Z",
-        "updated_at": "2026-12-20T13:44:47Z",
+        "updated_at": "2026-12-21T17:41:43Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 211848,
+        "stars": 211947,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-20T14:11:56Z",
+        "updated_at": "2026-12-21T17:17:11Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -32794,13 +32794,13 @@
         "name": "openwebui",
         "owner": "xzygreen",
         "description": "openwebui on pages with webdav",
-        "stars": 341,
+        "stars": 342,
         "language": "Shell",
         "url": "https://github.com/xzygreen/openwebui",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-07-23T03:47:45Z",
-        "updated_at": "2026-12-17T08:09:31Z",
+        "updated_at": "2026-12-20T17:33:18Z",
         "starred_at": "2025-09-08T05:54:34Z"
       },
       "summary": {
@@ -33265,7 +33265,7 @@
           "vite",
           "vue"
         ],
-        "pushed_at": "2026-12-20T14:10:55Z",
+        "pushed_at": "2026-12-21T17:26:49Z",
         "updated_at": "2026-12-03T12:21:01Z",
         "starred_at": "2025-08-25T03:56:43Z"
       },
@@ -33609,7 +33609,7 @@
         "name": "arkTS",
         "owner": "ohosvscode",
         "description": "🧩 VSCode鸿蒙ArkTS插件 ✨✍️ 支持各种补全/跳转 ⛺️ 支持codelinter检测代码错误 🎵 VSCode HarmonyOS ArkTS plugin for personal use ✨✍️ supports source code navigation and completion  ⛺️ supports codelinter to detect errors",
-        "stars": 865,
+        "stars": 866,
         "language": "TypeScript",
         "url": "https://github.com/ohosvscode/arkTS",
         "homepage": "https://marketplace.visualstudio.com/items?itemName=NailyZero.vscode-naily-ets",
@@ -33623,8 +33623,8 @@
           "vscode",
           "vscode-extensions"
         ],
-        "pushed_at": "2026-12-20T10:18:27Z",
-        "updated_at": "2026-12-18T09:24:05Z",
+        "pushed_at": "2026-12-21T16:18:09Z",
+        "updated_at": "2026-12-21T02:15:30Z",
         "starred_at": "2025-07-26T17:07:22Z"
       },
       "summary": {
@@ -33728,7 +33728,7 @@
         "name": "Milo-discord-fun-bot",
         "owner": "msgaxzzz",
         "description": "Open-source Discord bot for community operations, support, and lightweight moderation.",
-        "stars": 321,
+        "stars": 322,
         "language": "Python",
         "url": "https://github.com/msgaxzzz/Milo-discord-fun-bot",
         "homepage": "https://milo-discord-bot.menice.dev",
@@ -33739,7 +33739,7 @@
           "python"
         ],
         "pushed_at": "2026-03-20T20:56:10Z",
-        "updated_at": "2026-12-17T08:09:33Z",
+        "updated_at": "2026-12-21T00:04:01Z",
         "starred_at": "2025-07-23T11:52:10Z"
       },
       "summary": {
@@ -34073,13 +34073,13 @@
         "name": "aibotgo",
         "owner": "shengdingbox",
         "description": "🚀 AI 长文本大模型逆向API白嫖测试【特长：长文本解读整理】，支持高速流式输出、智能体对话、联网搜索、长文档解读、图像OCR、多轮对话，零配置部署，多路token支持，自动清理会话痕迹。",
-        "stars": 438,
+        "stars": 439,
         "language": "Java",
         "url": "https://github.com/shengdingbox/aibotgo",
         "homepage": "https://aibotgo.vercel.app",
         "topics": [],
         "pushed_at": "2025-12-05T03:26:43Z",
-        "updated_at": "2026-12-17T08:09:30Z",
+        "updated_at": "2026-12-21T02:57:15Z",
         "starred_at": "2025-07-22T12:37:43Z"
       },
       "summary": {
@@ -34668,13 +34668,13 @@
         "name": "nav",
         "owner": "1229984599",
         "description": "个人导航网站",
-        "stars": 373,
+        "stars": 374,
         "language": "Vue",
         "url": "https://github.com/1229984599/nav",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-03-18T13:00:05Z",
-        "updated_at": "2026-12-17T08:09:30Z",
+        "updated_at": "2026-12-20T21:37:38Z",
         "starred_at": "2025-07-20T01:22:44Z"
       },
       "summary": {
@@ -34793,7 +34793,7 @@
           "self-evolving-agents",
           "workflow"
         ],
-        "pushed_at": "2026-12-20T12:34:42Z",
+        "pushed_at": "2026-12-21T09:59:47Z",
         "updated_at": "2026-12-19T01:01:25Z",
         "starred_at": "2025-06-20T12:41:29Z"
       },
@@ -35052,13 +35052,13 @@
         "name": "Hax_Woiden_Expiration_Monitor",
         "owner": "lbjxr",
         "description": "这是一个用于 Telegram Bot 管理和 HAX.CO.ID 数据中心监控的组合型项目，支持 **Docker 部署** 和 **服务器后台运行** 两种模式。",
-        "stars": 298,
+        "stars": 299,
         "language": "Python",
         "url": "https://github.com/lbjxr/Hax_Woiden_Expiration_Monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-11-27T07:05:07Z",
-        "updated_at": "2026-12-17T08:09:32Z",
+        "updated_at": "2026-12-21T13:41:47Z",
         "starred_at": "2025-06-19T17:54:48Z"
       },
       "summary": {
@@ -35315,13 +35315,13 @@
         "name": "cf-vps-monitor",
         "owner": "kadidalax",
         "description": "用cloudflare worker搭建的vps探针+网站检测 面板，部署简单，不需要服务器。",
-        "stars": 949,
+        "stars": 950,
         "language": "TypeScript",
         "url": "https://github.com/kadidalax/cf-vps-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-26T16:36:17Z",
-        "updated_at": "2026-12-20T10:50:51Z",
+        "updated_at": "2026-12-21T17:37:40Z",
         "starred_at": "2025-06-18T16:04:51Z"
       },
       "summary": {
@@ -35379,7 +35379,7 @@
         "name": "Awesome-RL-for-Video-Generation",
         "owner": "wendell0218",
         "description": "A curated list of papers on reinforcement learning for video generation",
-        "stars": 586,
+        "stars": 585,
         "language": "N/A",
         "url": "https://github.com/wendell0218/Awesome-RL-for-Video-Generation",
         "homepage": "",
@@ -35392,7 +35392,7 @@
           "video-generation"
         ],
         "pushed_at": "2026-04-15T16:58:38Z",
-        "updated_at": "2026-12-03T12:21:12Z",
+        "updated_at": "2026-12-20T18:18:43Z",
         "starred_at": "2025-06-18T13:31:11Z"
       },
       "summary": {
@@ -35668,13 +35668,13 @@
         "name": "pixels-rover",
         "owner": "pixelsdb",
         "description": "The web UI of PixelsDB.",
-        "stars": 250,
+        "stars": 251,
         "language": "JavaScript",
         "url": "https://github.com/pixelsdb/pixels-rover",
         "homepage": "",
         "topics": [],
         "pushed_at": "2024-11-07T14:58:29Z",
-        "updated_at": "2026-12-17T08:09:30Z",
+        "updated_at": "2026-12-21T09:03:50Z",
         "starred_at": "2025-06-17T11:40:24Z"
       },
       "summary": {
@@ -35976,13 +35976,13 @@
         "name": "w0xking.github.io",
         "owner": "w0xking",
         "description": "blog",
-        "stars": 314,
+        "stars": 315,
         "language": "HTML",
         "url": "https://github.com/w0xking/w0xking.github.io",
         "homepage": "https://w0xking-github-io.vercel.app",
         "topics": [],
         "pushed_at": "2026-09-17T10:21:08Z",
-        "updated_at": "2026-12-17T08:09:32Z",
+        "updated_at": "2026-12-21T02:28:53Z",
         "starred_at": "2025-06-18T17:44:05Z"
       },
       "summary": {
@@ -36158,7 +36158,7 @@
           "typescript",
           "windows-app"
         ],
-        "pushed_at": "2026-12-20T06:47:40Z",
+        "pushed_at": "2026-12-21T15:04:56Z",
         "updated_at": "2026-12-19T13:06:21Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-20T08:47:24Z",
+        "updated_at": "2026-12-21T08:03:45Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -36529,13 +36529,13 @@
         "name": "domain-check-new",
         "owner": "lbjxr",
         "description": "这是一个简洁高效的域名可视化展示面板，基于Cloudflare Workers构建。它提供了一个直观的界面，让用户能够一目了然地查看他们域名的状态、注册商、注册日期、过期日期和使用进度，并可在到期前通过TG机器人向用户推送通知。",
-        "stars": 404,
+        "stars": 405,
         "language": "JavaScript",
         "url": "https://github.com/lbjxr/domain-check-new",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-29T06:42:17Z",
-        "updated_at": "2026-12-19T00:31:28Z",
+        "updated_at": "2026-12-21T10:56:53Z",
         "starred_at": "2025-06-09T15:28:24Z"
       },
       "summary": {
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 914,
+        "stars": 915,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-19T17:05:21Z",
+        "updated_at": "2026-12-21T04:39:37Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37488,7 +37488,7 @@
         "url": "https://github.com/Yoan98/Ncurator",
         "homepage": "https://www.guanzhangai.cn/zh",
         "topics": [],
-        "pushed_at": "2026-12-20T12:13:49Z",
+        "pushed_at": "2026-12-21T16:12:26Z",
         "updated_at": "2026-12-19T07:23:56Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
@@ -38072,7 +38072,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-06-16T15:48:58Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     "flechazo-crushed/webmeta-cli": {
       "metadata": {
@@ -38096,7 +38096,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-05-05T02:47:54Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     "fastbyte19/terraform-docker-postgresql": {
       "metadata": {
@@ -38187,7 +38187,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-07-27T10:33:47Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     "fastbyte18/Solana-NFT-Marketplace-by-CandyMachine": {
       "metadata": {
@@ -38230,7 +38230,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-11-21T01:15:31Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     "4pwn/CERBERUS-OPSCT": {
       "metadata": {
@@ -38309,7 +38309,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-10-15T21:53:03Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     "hixtty/domain-manage": {
       "metadata": {
@@ -38333,7 +38333,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-12-04T02:14:09Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     "tiouoo/archive": {
       "metadata": {
@@ -38407,7 +38407,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-12T03:53:29Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     },
     "s2rn/cerberust": {
       "metadata": {
@@ -38415,7 +38415,7 @@
         "name": "cerberust",
         "owner": "s2rn",
         "description": "CLI 사이버 보안 도구",
-        "stars": 222,
+        "stars": 226,
         "language": "Rust",
         "url": "https://github.com/s2rn/cerberust",
         "homepage": "",
@@ -38425,7 +38425,7 @@
           "toolchain"
         ],
         "pushed_at": "2026-12-19T18:53:23Z",
-        "updated_at": "2026-12-20T11:18:47Z",
+        "updated_at": "2026-12-21T16:52:21Z",
         "starred_at": "2025-09-26T15:10:47Z"
       },
       "summary": {
@@ -38435,7 +38435,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-19T18:53:23Z",
-      "updated_at": "2026-12-20"
+      "updated_at": "2026-12-21"
     }
   }
 }
