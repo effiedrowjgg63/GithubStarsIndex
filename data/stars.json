@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 15:35 UTC",
+  "last_updated": "2026-12-25 15:36 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7276,
+        "stars": 7277,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3119,7 +3119,7 @@
           "self-hosted"
         ],
         "pushed_at": "2026-12-21T03:13:31Z",
-        "updated_at": "2026-12-24T12:06:50Z",
+        "updated_at": "2026-12-25T10:21:52Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -4429,13 +4429,13 @@
         "name": "mcp-chrome",
         "owner": "hangwin",
         "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-        "stars": 12600,
+        "stars": 12602,
         "language": "TypeScript",
         "url": "https://github.com/hangwin/mcp-chrome",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-01-06T13:05:39Z",
-        "updated_at": "2026-12-24T12:27:45Z",
+        "updated_at": "2026-12-25T09:00:25Z",
         "starred_at": "2025-08-25T14:40:10Z"
       },
       "summary": {
@@ -31424,7 +31424,7 @@
         "name": "SmartStashDB",
         "owner": "Johonsoy",
         "description": "A High-Performance Key-Value Store",
-        "stars": 335,
+        "stars": 336,
         "language": "Go",
         "url": "https://github.com/Johonsoy/SmartStashDB",
         "homepage": "",
@@ -31435,7 +31435,7 @@
           "write-ahead-logging"
         ],
         "pushed_at": "2025-05-22T13:38:05Z",
-        "updated_at": "2026-12-21T00:33:43Z",
+        "updated_at": "2026-12-25T12:12:44Z",
         "starred_at": "2025-11-21T20:03:42Z"
       },
       "summary": {
@@ -31567,7 +31567,7 @@
         "name": "freephdlabor",
         "owner": "ltjed",
         "description": "freephdlabor: customizing personalized multiagent systems that researchs 24/7 on your own scientific problem",
-        "stars": 726,
+        "stars": 727,
         "language": "Python",
         "url": "https://github.com/ltjed/freephdlabor",
         "homepage": "https://freephdlabor.github.io/",
@@ -31579,7 +31579,7 @@
           "research-automation"
         ],
         "pushed_at": "2026-09-03T18:28:58Z",
-        "updated_at": "2026-12-19T23:38:05Z",
+        "updated_at": "2026-12-24T22:27:55Z",
         "starred_at": "2025-11-09T08:28:04Z"
       },
       "summary": {
@@ -31655,8 +31655,8 @@
         "full_name": "MGdaasLab/WHartTest",
         "name": "WHartTest",
         "owner": "MGdaasLab",
-        "description": "WHartTest 是一款AI驱动的测试自动化平台，实现从需求到可执行测试用例的自动化生成与管理，帮助测试团队提升效率与覆盖率。 (WHartTest is an AI-driven test automation platform that automates the generation and management of executable test cases from requirements, helping testing teams improve efficiency and coverage.)",
-        "stars": 1125,
+        "description": "面向研发全流程的 AI 智能验证与质量保障平台,功能即插件、双向 MCP、开源可私有化部署 |  Open-source AI verification & QA platform for the full development lifecycle. Plugin-driven, bidirectional MCP support, and fully self-hostable.",
+        "stars": 1127,
         "language": "Python",
         "url": "https://github.com/MGdaasLab/WHartTest",
         "homepage": "https://wharttest.mgdaas.com/",
@@ -31668,8 +31668,8 @@
           "intelligent-testing",
           "test-case-generation"
         ],
-        "pushed_at": "2026-11-12T09:01:08Z",
-        "updated_at": "2026-12-24T08:12:30Z",
+        "pushed_at": "2026-12-25T07:27:33Z",
+        "updated_at": "2026-12-25T09:42:10Z",
         "starred_at": "2025-11-09T01:37:27Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 5174,
+        "stars": 5191,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31814,8 +31814,8 @@
           "llm",
           "openharmony"
         ],
-        "pushed_at": "2026-12-24T13:26:07Z",
-        "updated_at": "2026-12-24T12:14:16Z",
+        "pushed_at": "2026-12-25T07:02:58Z",
+        "updated_at": "2026-12-25T13:08:58Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 212257,
+        "stars": 212394,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2026-12-24T15:31:17Z",
+        "updated_at": "2026-12-25T15:36:18Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -32361,7 +32361,7 @@
         "name": "c2sagent",
         "owner": "C2SAgent",
         "description": "C2S Agent is an lightweight AI Agent construction platform that provides configurable online Agents and MCP services, You can configure any HTTP request interface as an MCP tool. C2S Agent 是一个轻量级的AI Agent构建平台，提供在线可配置的Agent，MCP，您可以一个HTTP请求的接口配置成为一个MCP工具，Agent之间可以进行自交流。并提供了单端口多A2A服务，MCP服务的解决方案",
-        "stars": 300,
+        "stars": 302,
         "language": "Python",
         "url": "https://github.com/C2SAgent/c2sagent",
         "homepage": "https://www.c2sagent.com",
@@ -32373,7 +32373,7 @@
           "multi-agent"
         ],
         "pushed_at": "2026-05-01T14:26:26Z",
-        "updated_at": "2026-12-24T14:10:19Z",
+        "updated_at": "2026-12-25T10:21:11Z",
         "starred_at": "2025-09-26T01:38:12Z"
       },
       "summary": {
@@ -32399,7 +32399,7 @@
         "name": "p6s",
         "owner": "XiangyuFan17",
         "description": "🐘easily access PostgreSQL deployed in any environment, especially within Kubernetes (k8s).",
-        "stars": 252,
+        "stars": 253,
         "language": "Go",
         "url": "https://github.com/XiangyuFan17/p6s",
         "homepage": "",
@@ -32410,7 +32410,7 @@
           "terminal"
         ],
         "pushed_at": "2025-07-24T07:08:28Z",
-        "updated_at": "2026-12-17T08:09:33Z",
+        "updated_at": "2026-12-24T21:18:55Z",
         "starred_at": "2025-09-26T10:51:34Z"
       },
       "summary": {
@@ -32649,7 +32649,7 @@
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-03-20T12:43:19Z",
-        "updated_at": "2026-12-23T14:33:16Z",
+        "updated_at": "2026-12-24T15:48:15Z",
         "starred_at": "2025-09-18T13:29:59Z"
       },
       "summary": {
@@ -33045,13 +33045,13 @@
         "name": "lcy",
         "owner": "lizina66",
         "description": "一个随机图片的存储库",
-        "stars": 242,
+        "stars": 243,
         "language": "PHP",
         "url": "https://github.com/lizina66/lcy",
         "homepage": "https://t.alcy.cc",
         "topics": [],
         "pushed_at": "2026-03-31T05:25:59Z",
-        "updated_at": "2026-12-17T00:07:29Z",
+        "updated_at": "2026-12-24T21:45:00Z",
         "starred_at": "2025-09-07T09:46:35Z"
       },
       "summary": {
@@ -33491,13 +33491,13 @@
         "name": "dnspod-monitor",
         "owner": "harren-collections",
         "description": "",
-        "stars": 236,
+        "stars": 237,
         "language": "Python",
         "url": "https://github.com/harren-collections/dnspod-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-09-06T17:59:50Z",
-        "updated_at": "2026-12-17T08:09:30Z",
+        "updated_at": "2026-12-25T05:19:05Z",
         "starred_at": "2025-07-29T19:57:11Z"
       },
       "summary": {
@@ -33728,7 +33728,7 @@
         "name": "Milo-discord-fun-bot",
         "owner": "msgaxzzz",
         "description": "Open-source Discord bot for community operations, support, and lightweight moderation.",
-        "stars": 322,
+        "stars": 323,
         "language": "Python",
         "url": "https://github.com/msgaxzzz/Milo-discord-fun-bot",
         "homepage": "https://milo-discord-bot.menice.dev",
@@ -33739,7 +33739,7 @@
           "python"
         ],
         "pushed_at": "2026-03-20T20:56:10Z",
-        "updated_at": "2026-12-21T00:04:01Z",
+        "updated_at": "2026-12-25T14:03:39Z",
         "starred_at": "2025-07-23T11:52:10Z"
       },
       "summary": {
@@ -33900,7 +33900,7 @@
         "name": "Awesome-xiaohongshu-download-Tools",
         "owner": "zhugezifang",
         "description": "2027年6款小红书图片视频无水印下载工具推荐",
-        "stars": 288,
+        "stars": 289,
         "language": "N/A",
         "url": "https://github.com/zhugezifang/Awesome-xiaohongshu-download-Tools",
         "homepage": "https://www.xhs-download.org/zh",
@@ -33912,7 +33912,7 @@
           "xiaohongshu-scraper"
         ],
         "pushed_at": "2026-12-14T06:58:43Z",
-        "updated_at": "2026-12-19T19:01:45Z",
+        "updated_at": "2026-12-24T20:00:32Z",
         "starred_at": "2025-07-23T07:04:15Z"
       },
       "summary": {
@@ -34073,13 +34073,13 @@
         "name": "aibotgo",
         "owner": "shengdingbox",
         "description": "🚀 AI 长文本大模型逆向API白嫖测试【特长：长文本解读整理】，支持高速流式输出、智能体对话、联网搜索、长文档解读、图像OCR、多轮对话，零配置部署，多路token支持，自动清理会话痕迹。",
-        "stars": 439,
+        "stars": 440,
         "language": "Java",
         "url": "https://github.com/shengdingbox/aibotgo",
         "homepage": "https://aibotgo.vercel.app",
         "topics": [],
         "pushed_at": "2025-12-05T03:26:43Z",
-        "updated_at": "2026-12-21T02:57:15Z",
+        "updated_at": "2026-12-25T03:03:47Z",
         "starred_at": "2025-07-22T12:37:43Z"
       },
       "summary": {
@@ -34241,13 +34241,13 @@
         "name": "platform-frontend",
         "owner": "hedwa",
         "description": "",
-        "stars": 282,
+        "stars": 284,
         "language": "Vue",
         "url": "https://github.com/hedwa/platform-frontend",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-06-19T13:20:59Z",
-        "updated_at": "2026-12-17T08:09:32Z",
+        "updated_at": "2026-12-25T01:38:15Z",
         "starred_at": "2025-07-21T21:30:06Z"
       },
       "summary": {
@@ -34404,13 +34404,13 @@
         "name": "auto-read-liunxdo",
         "owner": "14790897",
         "description": "Auto-scrubbing of  articles and auto-likes in discourse",
-        "stars": 789,
+        "stars": 788,
         "language": "JavaScript",
         "url": "https://github.com/14790897/auto-read-liunxdo",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-06-04T03:42:14Z",
-        "updated_at": "2026-12-19T11:08:45Z",
+        "updated_at": "2026-12-25T10:25:48Z",
         "starred_at": "2025-07-20T20:48:08Z"
       },
       "summary": {
@@ -34438,13 +34438,13 @@
         "name": "2048--",
         "owner": "sz30",
         "description": "2048++:An enhanced version based on the classic sudoku game 2048, adding interesting recall and cheat features!!",
-        "stars": 519,
+        "stars": 520,
         "language": "HTML",
         "url": "https://github.com/sz30/2048--",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-11-10T09:30:46Z",
-        "updated_at": "2026-12-17T08:09:31Z",
+        "updated_at": "2026-12-25T08:06:33Z",
         "starred_at": "2025-07-20T09:29:03Z"
       },
       "summary": {
@@ -34668,13 +34668,13 @@
         "name": "nav",
         "owner": "1229984599",
         "description": "个人导航网站",
-        "stars": 375,
+        "stars": 376,
         "language": "Vue",
         "url": "https://github.com/1229984599/nav",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-03-18T13:00:05Z",
-        "updated_at": "2026-12-22T02:56:04Z",
+        "updated_at": "2026-12-24T21:44:54Z",
         "starred_at": "2025-07-20T01:22:44Z"
       },
       "summary": {
@@ -34776,7 +34776,7 @@
         "name": "Sage",
         "owner": "ZHangZHengEric",
         "description": "An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP, stateful execution, and multi-agent workflows.",
-        "stars": 1217,
+        "stars": 1218,
         "language": "Python",
         "url": "https://github.com/ZHangZHengEric/Sage",
         "homepage": "https://zhangzhengeric.github.io/Sage/",
@@ -34793,8 +34793,8 @@
           "self-evolving-agents",
           "workflow"
         ],
-        "pushed_at": "2026-12-23T10:39:25Z",
-        "updated_at": "2026-12-23T03:55:39Z",
+        "pushed_at": "2026-12-25T14:43:35Z",
+        "updated_at": "2026-12-25T08:18:04Z",
         "starred_at": "2025-06-20T12:41:29Z"
       },
       "summary": {
@@ -35315,13 +35315,13 @@
         "name": "cf-vps-monitor",
         "owner": "kadidalax",
         "description": "用cloudflare worker搭建的vps探针+网站检测 面板，部署简单，不需要服务器。",
-        "stars": 952,
+        "stars": 954,
         "language": "TypeScript",
         "url": "https://github.com/kadidalax/cf-vps-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-26T16:36:17Z",
-        "updated_at": "2026-12-24T01:11:39Z",
+        "updated_at": "2026-12-25T14:50:12Z",
         "starred_at": "2025-06-18T16:04:51Z"
       },
       "summary": {
@@ -35418,7 +35418,7 @@
         "name": "Tigo",
         "owner": "karldoenitz",
         "description": "Tigo is an HTTP web framework written in Go (Golang).It features a Tornado-like API with better performance.  Tigo是一款用Go语言开发的web应用框架，API特性类似于Tornado并且拥有比Tornado更好的性能。",
-        "stars": 2193,
+        "stars": 2195,
         "language": "Go",
         "url": "https://github.com/karldoenitz/Tigo",
         "homepage": "https://karldoenitz.github.io/Tigo/",
@@ -35432,7 +35432,7 @@
           "web"
         ],
         "pushed_at": "2026-06-05T10:03:21Z",
-        "updated_at": "2026-12-17T08:09:29Z",
+        "updated_at": "2026-12-25T00:03:43Z",
         "starred_at": "2025-06-18T07:51:29Z"
       },
       "summary": {
@@ -36136,7 +36136,7 @@
         "name": "MarkFlowy",
         "owner": "drl990114",
         "description": "A high-performance, local-first Markdown editor and general-purpose text editor for Windows, macOS, and Linux, with WYSIWYG and Markdown source editing.",
-        "stars": 2485,
+        "stars": 2489,
         "language": "TypeScript",
         "url": "https://github.com/drl990114/MarkFlowy",
         "homepage": "https://www.markflowy.cc",
@@ -36158,8 +36158,8 @@
           "typescript",
           "windows-app"
         ],
-        "pushed_at": "2026-12-23T14:36:48Z",
-        "updated_at": "2026-12-24T08:25:01Z",
+        "pushed_at": "2026-12-24T16:01:32Z",
+        "updated_at": "2026-12-25T11:17:22Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
       "summary": {
@@ -36485,7 +36485,7 @@
         "name": "CloudPaste",
         "owner": "ling-drag0n",
         "description": "🌩️ Serverless 自托管的文件管理与文本分享工具/网盘，支持多存储聚合管理和WebDAV 服务挂载。兼容 S3、WebDAV、OneDrive、Google Drive、Telegram、HF、GitHub 等。内置   Markdown 编辑器、30+文件格式预览。支持 Cloudflare Workers 或 Docker 部署。",
-        "stars": 2752,
+        "stars": 2756,
         "language": "JavaScript",
         "url": "https://github.com/ling-drag0n/CloudPaste",
         "homepage": "https://doc.cloudpaste.qzz.io",
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-22T10:21:58Z",
+        "updated_at": "2026-12-25T08:51:39Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -36697,13 +36697,13 @@
         "name": "sublink-worker",
         "owner": "qqzwqq",
         "description": "无需服务器，一键部署，快速使用自建节点分享URL进行订阅转换，提供灵活的自定义选项，支持SingBox/Clash/V2Ray/Xray",
-        "stars": 428,
+        "stars": 429,
         "language": "JavaScript",
         "url": "https://github.com/qqzwqq/sublink-worker",
         "homepage": "https://sublink-worker.sageer.me/",
         "topics": [],
         "pushed_at": "2026-12-04T22:41:58Z",
-        "updated_at": "2026-12-22T14:24:34Z",
+        "updated_at": "2026-12-24T21:45:44Z",
         "starred_at": "2025-06-08T09:23:40Z"
       },
       "summary": {
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 922,
+        "stars": 923,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-24T10:41:59Z",
+        "updated_at": "2026-12-25T12:49:02Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37488,7 +37488,7 @@
         "url": "https://github.com/Yoan98/Ncurator",
         "homepage": "https://www.guanzhangai.cn",
         "topics": [],
-        "pushed_at": "2026-12-24T07:35:13Z",
+        "pushed_at": "2026-12-25T12:07:31Z",
         "updated_at": "2026-12-24T06:40:50Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
@@ -37677,7 +37677,7 @@
           "weaviate"
         ],
         "pushed_at": "2026-12-24T12:50:42Z",
-        "updated_at": "2026-12-23T23:57:17Z",
+        "updated_at": "2026-12-25T02:37:39Z",
         "starred_at": "2025-11-09T06:43:19Z"
       },
       "summary": {
@@ -38056,13 +38056,13 @@
         "name": "vue-festival-wishes",
         "owner": "itmanmax",
         "description": "A Vue-based festival greeting page with animated, personalizable wishes.",
-        "stars": 357,
+        "stars": 358,
         "language": "Vue",
         "url": "https://github.com/itmanmax/vue-festival-wishes",
         "homepage": "https://mylove2.maxtral.fun",
         "topics": [],
         "pushed_at": "2026-06-16T15:48:58Z",
-        "updated_at": "2026-12-24T12:00:18Z",
+        "updated_at": "2026-12-24T16:56:03Z",
         "starred_at": "2025-06-19T19:06:51Z"
       },
       "summary": {
@@ -38072,7 +38072,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-06-16T15:48:58Z",
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
     },
     "flechazo-crushed/webmeta-cli": {
       "metadata": {
@@ -38096,7 +38096,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-05-05T02:47:54Z",
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
     },
     "fastbyte19/terraform-docker-postgresql": {
       "metadata": {
@@ -38187,7 +38187,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-07-27T10:33:47Z",
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
     },
     "fastbyte18/Solana-NFT-Marketplace-by-CandyMachine": {
       "metadata": {
@@ -38230,7 +38230,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-11-21T01:15:31Z",
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
     },
     "4pwn/CERBERUS-OPSCT": {
       "metadata": {
@@ -38309,7 +38309,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-10-15T21:53:03Z",
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
     },
     "hixtty/domain-manage": {
       "metadata": {
@@ -38333,7 +38333,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-12-04T02:14:09Z",
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
     },
     "tiouoo/archive": {
       "metadata": {
@@ -38415,7 +38415,7 @@
         "name": "cerberust",
         "owner": "s2rn",
         "description": "CLI 사이버 보안 도구",
-        "stars": 236,
+        "stars": 248,
         "language": "Rust",
         "url": "https://github.com/s2rn/cerberust",
         "homepage": "",
@@ -38425,7 +38425,7 @@
           "toolchain"
         ],
         "pushed_at": "2026-12-19T18:53:23Z",
-        "updated_at": "2026-12-24T15:11:24Z",
+        "updated_at": "2026-12-25T15:00:02Z",
         "starred_at": "2025-09-26T15:10:47Z"
       },
       "summary": {
@@ -38435,7 +38435,29 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-19T18:53:23Z",
-      "updated_at": "2026-12-24"
+      "updated_at": "2026-12-25"
+    },
+    "s2rn/pentest-recon-toolkit": {
+      "metadata": {
+        "full_name": "s2rn/pentest-recon-toolkit",
+        "name": "pentest-recon-toolkit",
+        "owner": "s2rn",
+        "description": "",
+        "stars": 389,
+        "language": "Go",
+        "url": "https://github.com/s2rn/pentest-recon-toolkit",
+        "homepage": "",
+        "topics": [],
+        "pushed_at": "2026-12-25T12:48:23Z",
+        "updated_at": "2026-12-25T12:24:16Z",
+        "starred_at": "2025-10-23T21:08:06Z"
+      },
+      "summary": {
+        "zh": "暂无描述。",
+        "tags": []
+      },
+      "pushed_at": "2026-12-25T12:48:23Z",
+      "updated_at": "2026-12-25"
     }
   }
 }
