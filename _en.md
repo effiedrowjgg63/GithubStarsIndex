@@ -1,6 +1,6 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2026-12-31 16:12 UTC · Total: 173
+> Updated: 2027-01-01 16:31 UTC · Total: 172
 
 ---
 
@@ -64,7 +64,6 @@
 - [[#talex-touch/tuff|talex-touch/tuff]]
 - [[#MoezBenHassen/Elkindy-Frontend-ENIGMA|MoezBenHassen/Elkindy-Frontend-ENIGMA]]
 - [[#William-Liwei/ccfonline|William-Liwei/ccfonline]]
-- [[#Johnsheng1/cf-ai-TGbot|Johnsheng1/cf-ai-TGbot]]
 - [[#mistercosss/dtoks|mistercosss/dtoks]]
 - [[#yluiop123/orange|yluiop123/orange]]
 - [[#Shengxiang-Lin/IMIS-BS|Shengxiang-Lin/IMIS-BS]]
@@ -282,7 +281,7 @@
 ## ltjed/freephdlabor
 
 > [!info]
-> ⭐ 726 · Python · 2026-12-28T19:53:06Z  
+> ⭐ 725 · Python · 2026-12-31T17:35:45Z  
 > [GitHub](https://github.com/ltjed/freephdlabor) · [Website](https://freephdlabor.github.io/)  
 > `#AI Agents` `#Automated Research` `#Multiagent Systems` `#Scientific Research` `#ai-agents` `#ai4science` `#autonomous-agents` `#multiagent-systems` `#research-automation` 
 > freephdlabor is an open-source multiagent framework automating the full scientific research lifecycle—from hypothesis generation to experimentation and publication-ready manuscripts. It supports out-of-the-box use or domain-specific customization, featuring dynamic workflows, human-in-the-loop feedback, and continual research capabilities across fields like materials science and biology.
@@ -332,7 +331,7 @@
 ## Moonrend/Classworks
 
 > [!info]
-> ⭐ 346 · Vue · 2026-12-12T13:40:38Z  
+> ⭐ 346 · Vue · 2027-01-01T03:35:14Z  
 > [GitHub](https://github.com/Moonrend/Classworks) · [Website](https://cs.houlang.cloud)  
 > `#Classroom Management` `#EdTech` `#Web Application` `#edu` `#education` `#educational` `#educational-project` `#educational-software` 
 > Classworks is a classroom display tool designed for managing assignments on large screens. Built with Node.js and pnpm, it offers a clean web interface for teachers to publish tasks and track student progress in real time, enhancing classroom engagement.
@@ -342,7 +341,7 @@
 ## Chevey339/kelivo
 
 > [!info]
-> ⭐ 5,262 · Dart · 2026-12-31T14:20:18Z  
+> ⭐ 5,265 · Dart · 2027-01-01T16:01:00Z  
 > [GitHub](https://github.com/Chevey339/kelivo) · [Website](https://kelivo.psycheas.top)  
 > `#AI 智能体` `#Cross-Platform` `#Flutter` `#ai` `#android` `#chatbot` `#chatbox` `#flutter` `#flutter-apps` `#harmony` `#harmonyos` `#ios` `#llm` `#openharmony` 
 > Kelivo is a cross-platform LLM chat client built with Flutter, supporting mobile (Android/iOS/Harmony) and desktop (Windows/macOS/Linux). It features modern Material You design, multi-language support, integration with major AI providers, MCP tools, web search, TTS, Markdown rendering, and custom fonts for an intelligent conversational experience.
@@ -352,7 +351,7 @@
 ## DigitalPlatDev/FreeDomain
 
 > [!info]
-> ⭐ 213,065 · Markdown · 2026-12-31T16:04:05Z  
+> ⭐ 213,025 · Markdown · 2027-01-01T16:20:47Z  
 > [GitHub](https://github.com/DigitalPlatDev/FreeDomain) · [Website](https://dashboard.digitalplat.org)  
 > `#Digital Identity` `#Domain Service` `#Free Domain` `#digitalplat` `#dns` `#dns-tutorial` `#documentation` `#domain` `#domain-platform` `#domain-registration` `#domainname` `#domains` `#education` `#free` `#free-domain` `#freedomain` `#internet-infrastructure` `#nameserver` 
 > DigitalPlat FreeDomain offers free domain registration for individuals and organizations with exclusive extensions like .DPDNS.ORG and .US.KG. Built and maintained by Edward Hsing, founder of DigitalPlat Foundation, it integrates seamlessly with popular DNS providers such as Cloudflare. With over 400,000 domains registered, it empowers users to establish a digital presence at zero cost, promoting open access to the web.
@@ -470,7 +469,7 @@
 ## s2rn/cerberust
 
 > [!info]
-> ⭐ 278 · Rust · 2026-12-31T13:57:44Z  
+> ⭐ 292 · Rust · 2027-01-01T16:18:35Z  
 > [GitHub](https://github.com/s2rn/cerberust)  
 > `#cerberus` `#rust-cli` `#toolchain` 
 > Generation failed
@@ -714,7 +713,7 @@
 ## hangwin/mcp-chrome
 
 > [!info]
-> ⭐ 12,595 · TypeScript · 2026-12-30T19:50:53Z  
+> ⭐ 12,596 · TypeScript · 2027-01-01T11:59:55Z  
 > [GitHub](https://github.com/hangwin/mcp-chrome)  
 > `#AI 智能体` `#Browser Automation` `#Semantic Search` 
 > Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes browser functionality to AI assistants like Claude, enabling complex automation, content analysis, and semantic search. It leverages your existing Chrome browser with preserved login states and settings, supports 20+ tools, offers local streamable HTTP communication, and features SIMD-accelerated vector database for intelligent tab content discovery.
@@ -758,16 +757,6 @@
 > `#Academic Information` `#Conferences & Journals` `#Data Query` 
 > CCF Online is an online platform specializing in computer science conference and journal information, offering key data such as submission deadlines, acceptance rates, and impact factors. It supports multi-dimensional filtering and visualization to help researchers efficiently plan academic activities.
 > <sub>CCF Online is an online query platform focusing on academic conferences and periodicals in the computer field.</sub>
-
----
-## Johnsheng1/cf-ai-TGbot
-
-> [!info]
-> ⭐ 380 · JavaScript · 2026-12-29T03:25:09Z  
-> [GitHub](https://github.com/Johnsheng1/cf-ai-TGbot)  
-> `#AI 智能体` `#Node.js` `#Telegram Bot` 
-> CF-ai-TGbot is a customizable Telegram bot built with Node.js, leveraging Cloudflare AI Gateway for intelligent, context-aware conversations. It supports memory-based dialogue, multi-model switching, per-group customization (persona/keywords), and automatic Markdown-to-HTML formatting. Features full command control and PM2 deployment for 24/7 operation, ideal for enterprise-grade AI chat solutions.
-> <sub>CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-aware conversations. 🌐🤖</sub>
 
 ---
 ## mistercosss/dtoks
@@ -830,7 +819,7 @@
 ## cokice/japanese-analyzer
 
 > [!info]
-> ⭐ 804 · TypeScript · 2026-12-27T17:18:10Z  
+> ⭐ 803 · TypeScript · 2027-01-01T00:53:10Z  
 > [GitHub](https://github.com/cokice/japanese-analyzer) · [Website](https://nihongodemo.howen.ink/)  
 > `#AI LLM` `#Japanese Learning` `#Web Application` 
 > AI-powered Japanese sentence analyzer using Gemini Flash model, designed for Chinese learners. Features intelligent syntax parsing, OCR text extraction, TTS pronunciation, bilingual translation, dark mode, and customizable API key deployment with password protection.
@@ -1172,7 +1161,7 @@
 ## lumia431/reaction
 
 > [!info]
-> ⭐ 604 · C++ · 2026-12-28T08:06:05Z  
+> ⭐ 605 · C++ · 2027-01-01T09:14:04Z  
 > [GitHub](https://github.com/lumia431/reaction)  
 > `#C++20` `#High-Performance Computing` `#Reactive Programming` `#modern-cpp` `#mvvm-framework` `#reactive-programming` `#template-meta-programming` `#ui-dataflow` 
 > Reaction is a blazing-fast, modern C++20 header-only reactive framework that brings React/Vue-style dataflow to native C++. It features zero-cost abstractions via compile-time computation, automatic dependency tracking with DAG-based propagation, and multi-threading support, making it ideal for UI dataflow, game logic, financial services, and real-time calculations.
@@ -1301,7 +1290,7 @@
 ## karldoenitz/Tigo
 
 > [!info]
-> ⭐ 2,196 · Go · 2026-12-30T19:16:19Z  
+> ⭐ 2,195 · Go · 2027-01-01T07:12:19Z  
 > [GitHub](https://github.com/karldoenitz/Tigo) · [Website](https://karldoenitz.github.io/Tigo/)  
 > `#Go Language` `#High Concurrency` `#Web Framework` `#go` `#golang` `#middleware` `#rest-api` `#restful` `#tigo` `#web` 
 > Tigo is a high-performance Go web framework featuring Tornado-like asynchronous APIs with superior performance. It supports routing, middleware, and RESTful development via tools like the scaffold generator 'tiger' and session plugin 'tission', ideal for building scalable backend services.
@@ -1321,7 +1310,7 @@
 ## tbphp/gpt-load
 
 > [!info]
-> ⭐ 7,273 · Go · 2026-12-31T15:15:56Z  
+> ⭐ 7,276 · Go · 2027-01-01T08:44:19Z  
 > [GitHub](https://github.com/tbphp/gpt-load) · [Website](https://gpt-load.com)  
 > `#AI Proxy` `#API Gateway` `#Key Management` `#Load Balancing` `#ai-gateway` `#anthropic` `#api-gateway` `#claude` `#claude-code` `#codex` `#gemini` `#gin` `#go` `#golang` `#llm` `#llm-gateway` `#load-balancer` `#openai` `#self-hosted` 
 > GPT-Load is a high-performance, enterprise-grade transparent proxy service for AI APIs, designed for developers and enterprises integrating multiple AI services. Built with Go, it features intelligent key rotation, load balancing, automatic failure recovery, hot-reload configuration, and comprehensive monitoring. Supports OpenAI, Google Gemini, and Anthropic Claude APIs with a Vue 3 management interface.
@@ -1500,7 +1489,7 @@
 ## drl990114/MarkFlowy
 
 > [!info]
-> ⭐ 2,499 · TypeScript · 2026-12-30T22:21:29Z  
+> ⭐ 2,500 · TypeScript · 2027-01-01T03:36:45Z  
 > [GitHub](https://github.com/drl990114/MarkFlowy) · [Website](https://www.markflowy.cc)  
 > `#AI 智能体` `#Markdown Editor` `#桌面应用` `#ai` `#chatgpt` `#cross-platform` `#deepseek` `#editor` `#linux-app` `#local-first` `#macos-app` `#markdown` `#markdowneditor` `#notes-app` `#reactjs` `#rust-lang` `#tauri` `#typescript` `#windows-app` 
 > MarkFlowy is a modern, intelligent Markdown editor built with Tauri for lightweight performance (<20MB). It features integrated AI (Copilot, translation, summarization), multi-mode editing (source/WYSIWYG), Prosemirror core, custom themes, and cross-platform support. Designed for efficient writing, document management, and content creation.
@@ -1576,7 +1565,7 @@
 ## ling-drag0n/CloudPaste
 
 > [!info]
-> ⭐ 2,770 · JavaScript · 2026-12-31T07:45:33Z  
+> ⭐ 2,771 · JavaScript · 2026-12-31T20:47:20Z  
 > [GitHub](https://github.com/ling-drag0n/CloudPaste) · [Website](https://doc.cloudpaste.qzz.io)  
 > `#File Management` `#Multi-Storage Integration` `#Serverless Architecture` `#cloudflare` `#cloudflare-workers` `#docker` `#file-browser` `#huggingface` `#markdown` `#onedrive` `#s3` `#telegram` `#telegrambot` `#webdav` 
 > CloudPaste is a serverless file management and text sharing tool built on Cloudflare Workers, supporting multi-storage aggregation (S3, WebDAV, OneDrive, Google Drive, etc.), online preview for 30+ file formats, and WebDAV mounting. It features an integrated Markdown editor with real-time preview and export to PDF/HTML, deployable via Docker or Cloudflare Workers.
@@ -1711,7 +1700,7 @@
 ## IonRh/TGBot_RSS
 
 > [!info]
-> ⭐ 448 · Go · 2026-12-26T05:11:05Z  
+> ⭐ 447 · Go · 2027-01-01T14:59:49Z  
 > [GitHub](https://github.com/IonRh/TGBot_RSS)  
 > `#Information Push` `#RSS Subscription` `#Telegram Bot` 
 > TGBot_RSS is a Telegram Bot-based RSS subscription tool that supports keyword filtering, multi-user subscriptions, and customizable push formats. It features scheduled updates, image extraction, HTML tag support, and proxy configuration, deployable via Docker or VPS for automated content monitoring and real-time notifications.
