@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 16:31 UTC",
+  "last_updated": "2027-01-02 15:14 UTC",
   "repos": {
     "waoowaooAI/waoowaoo": {
       "metadata": {
@@ -3097,7 +3097,7 @@
         "name": "gpt-load",
         "owner": "tbphp",
         "description": "Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。",
-        "stars": 7276,
+        "stars": 7275,
         "language": "Go",
         "url": "https://github.com/tbphp/gpt-load",
         "homepage": "https://gpt-load.com",
@@ -3119,7 +3119,7 @@
           "self-hosted"
         ],
         "pushed_at": "2026-12-31T14:35:46Z",
-        "updated_at": "2027-01-01T08:44:19Z",
+        "updated_at": "2027-01-02T05:34:52Z",
         "starred_at": "2025-06-18T04:14:43Z"
       },
       "summary": {
@@ -4429,13 +4429,13 @@
         "name": "mcp-chrome",
         "owner": "hangwin",
         "description": "Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes your Chrome browser functionality to AI assistants like Claude, enabling complex browser automation, content analysis, and semantic search.",
-        "stars": 12596,
+        "stars": 12595,
         "language": "TypeScript",
         "url": "https://github.com/hangwin/mcp-chrome",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-01-06T13:05:39Z",
-        "updated_at": "2027-01-01T11:59:55Z",
+        "updated_at": "2027-01-02T09:25:51Z",
         "starred_at": "2025-08-25T14:40:10Z"
       },
       "summary": {
@@ -31324,7 +31324,7 @@
         "name": "snow-cli",
         "owner": "MayDay-wpf",
         "description": "Agentic coding in your terminal,Simultaneously compatible with OpenAI, Gemini, and Claude.运行在终端的 AI 编程智能体，同时兼容 Deepseek、OpenAI、Gemini和Claude。",
-        "stars": 1041,
+        "stars": 1042,
         "language": "TypeScript",
         "url": "https://github.com/MayDay-wpf/snow-cli",
         "homepage": "",
@@ -31334,7 +31334,7 @@
           "ai-coding"
         ],
         "pushed_at": "2026-12-28T01:59:56Z",
-        "updated_at": "2026-12-24T05:59:47Z",
+        "updated_at": "2027-01-02T13:57:21Z",
         "starred_at": "2025-11-23T10:29:17Z"
       },
       "summary": {
@@ -31797,7 +31797,7 @@
         "name": "kelivo",
         "owner": "Chevey339",
         "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
-        "stars": 5265,
+        "stars": 5278,
         "language": "Dart",
         "url": "https://github.com/Chevey339/kelivo",
         "homepage": "https://kelivo.psycheas.top",
@@ -31815,7 +31815,7 @@
           "openharmony"
         ],
         "pushed_at": "2027-01-01T10:12:55Z",
-        "updated_at": "2027-01-01T16:01:00Z",
+        "updated_at": "2027-01-02T13:19:48Z",
         "starred_at": "2025-10-28T08:02:47Z"
       },
       "summary": {
@@ -31841,7 +31841,7 @@
         "name": "FreeDomain",
         "owner": "DigitalPlatDev",
         "description": "Free domain registration and practical DNS learning resources for everyone.",
-        "stars": 213025,
+        "stars": 213108,
         "language": "Markdown",
         "url": "https://github.com/DigitalPlatDev/FreeDomain",
         "homepage": "https://dashboard.digitalplat.org",
@@ -31863,7 +31863,7 @@
           "nameserver"
         ],
         "pushed_at": "2026-08-12T10:36:46Z",
-        "updated_at": "2027-01-01T16:20:47Z",
+        "updated_at": "2027-01-02T15:11:56Z",
         "starred_at": "2025-10-26T08:03:55Z"
       },
       "summary": {
@@ -31889,13 +31889,13 @@
         "name": "LinkPass",
         "owner": "Taocrypt",
         "description": "通过github.io域名实现QQ、微信防红接口",
-        "stars": 102,
+        "stars": 103,
         "language": "SCSS",
         "url": "https://github.com/Taocrypt/LinkPass",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-08-23T12:37:48Z",
-        "updated_at": "2026-12-30T09:50:35Z",
+        "updated_at": "2027-01-02T08:05:45Z",
         "starred_at": "2025-10-25T03:52:39Z"
       },
       "summary": {
@@ -33609,7 +33609,7 @@
         "name": "arkTS",
         "owner": "ohosvscode",
         "description": "🧩 VSCode鸿蒙ArkTS插件 ✨✍️ 支持各种补全/跳转 ⛺️ 支持codelinter检测代码错误 🎵 VSCode HarmonyOS ArkTS plugin for personal use ✨✍️ supports source code navigation and completion  ⛺️ supports codelinter to detect errors",
-        "stars": 868,
+        "stars": 867,
         "language": "TypeScript",
         "url": "https://github.com/ohosvscode/arkTS",
         "homepage": "https://marketplace.visualstudio.com/items?itemName=NailyZero.vscode-naily-ets",
@@ -33623,8 +33623,8 @@
           "vscode",
           "vscode-extensions"
         ],
-        "pushed_at": "2027-01-01T02:27:51Z",
-        "updated_at": "2026-12-31T09:38:27Z",
+        "pushed_at": "2027-01-02T07:17:32Z",
+        "updated_at": "2027-01-02T09:14:33Z",
         "starred_at": "2025-07-26T17:07:22Z"
       },
       "summary": {
@@ -34776,7 +34776,7 @@
         "name": "Sage",
         "owner": "ZHangZHengEric",
         "description": "An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP, stateful execution, and multi-agent workflows.",
-        "stars": 1222,
+        "stars": 1223,
         "language": "Python",
         "url": "https://github.com/ZHangZHengEric/Sage",
         "homepage": "https://zhangzhengeric.github.io/Sage/",
@@ -34794,7 +34794,7 @@
           "workflow"
         ],
         "pushed_at": "2026-12-31T10:32:30Z",
-        "updated_at": "2026-12-29T22:39:47Z",
+        "updated_at": "2027-01-02T10:41:39Z",
         "starred_at": "2025-06-20T12:41:29Z"
       },
       "summary": {
@@ -35315,13 +35315,13 @@
         "name": "cf-vps-monitor",
         "owner": "kadidalax",
         "description": "用cloudflare worker搭建的vps探针+网站检测 面板，部署简单，不需要服务器。",
-        "stars": 956,
+        "stars": 957,
         "language": "TypeScript",
         "url": "https://github.com/kadidalax/cf-vps-monitor",
         "homepage": "",
         "topics": [],
         "pushed_at": "2026-10-26T16:36:17Z",
-        "updated_at": "2026-12-29T00:39:22Z",
+        "updated_at": "2027-01-02T08:10:04Z",
         "starred_at": "2025-06-18T16:04:51Z"
       },
       "summary": {
@@ -36159,7 +36159,7 @@
           "windows-app"
         ],
         "pushed_at": "2026-12-30T05:11:14Z",
-        "updated_at": "2027-01-01T03:36:45Z",
+        "updated_at": "2027-01-02T10:58:39Z",
         "starred_at": "2025-06-10T21:09:44Z"
       },
       "summary": {
@@ -36503,7 +36503,7 @@
           "webdav"
         ],
         "pushed_at": "2026-01-23T08:12:18Z",
-        "updated_at": "2026-12-31T20:47:20Z",
+        "updated_at": "2027-01-02T06:56:38Z",
         "starred_at": "2025-06-10T02:20:49Z"
       },
       "summary": {
@@ -36729,13 +36729,13 @@
         "name": "my-ai-agent",
         "owner": "Cunninger",
         "description": "My AI Agent 是一个基于 Spring Boot 和 Spring AI 框架构建的智能代理服务，集成了现代大模型能力，提供对话记忆、多模态交互等功能。本项目通过整合阿里云灵积大模型服务，实现了RAG、MCP的等主流功能",
-        "stars": 154,
+        "stars": 153,
         "language": "Java",
         "url": "https://github.com/Cunninger/my-ai-agent",
         "homepage": "",
         "topics": [],
         "pushed_at": "2025-09-24T11:22:35Z",
-        "updated_at": "2026-11-18T09:49:18Z",
+        "updated_at": "2027-01-02T10:38:43Z",
         "starred_at": "2025-06-08T08:29:20Z"
       },
       "summary": {
@@ -37049,7 +37049,7 @@
         "name": "SuperAutoStudy",
         "owner": "Dainoar",
         "description": "超星学习通/学习通/泛雅学习通自动云端刷课的Springboot项目,支持多级倍速播放和自动答题，已接入Super题库+大模型答题。",
-        "stars": 926,
+        "stars": 927,
         "language": "Java",
         "url": "https://github.com/Dainoar/SuperAutoStudy",
         "homepage": "",
@@ -37059,7 +37059,7 @@
           "springboot"
         ],
         "pushed_at": "2026-07-14T04:15:38Z",
-        "updated_at": "2026-12-31T04:52:47Z",
+        "updated_at": "2027-01-02T10:24:32Z",
         "starred_at": "2025-06-07T17:41:38Z"
       },
       "summary": {
@@ -37149,7 +37149,7 @@
         "name": "saga-reader",
         "owner": "sopaco",
         "description": "💪🏻 Blazing-Fast and Extremely-Lightweight Internet Reader driven by AI! Your AI-Powered think tank assistant.(Built with Rust, Tauri & Svelte)",
-        "stars": 515,
+        "stars": 514,
         "language": "Rust",
         "url": "https://github.com/sopaco/saga-reader",
         "homepage": "https://aiqino.netlify.app/",
@@ -37162,7 +37162,7 @@
           "tauri"
         ],
         "pushed_at": "2026-07-11T23:53:03Z",
-        "updated_at": "2026-12-27T13:32:49Z",
+        "updated_at": "2027-01-02T08:58:24Z",
         "starred_at": "2025-06-07T14:26:31Z"
       },
       "summary": {
@@ -38072,7 +38072,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-06-16T15:48:58Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "flechazo-crushed/webmeta-cli": {
       "metadata": {
@@ -38096,7 +38096,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-05-05T02:47:54Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "fastbyte19/terraform-docker-postgresql": {
       "metadata": {
@@ -38187,7 +38187,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-07-27T10:33:47Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "fastbyte18/Solana-NFT-Marketplace-by-CandyMachine": {
       "metadata": {
@@ -38230,7 +38230,7 @@
         "tags_en": []
       },
       "pushed_at": "2025-11-21T01:15:31Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "4pwn/CERBERUS-OPSCT": {
       "metadata": {
@@ -38309,7 +38309,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-27T10:06:20Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "hixtty/domain-manage": {
       "metadata": {
@@ -38333,7 +38333,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-27T10:06:08Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "tiouoo/archive": {
       "metadata": {
@@ -38415,7 +38415,7 @@
         "name": "cerberust",
         "owner": "s2rn",
         "description": "CLI 사이버 보안 도구",
-        "stars": 292,
+        "stars": 296,
         "language": "Rust",
         "url": "https://github.com/s2rn/cerberust",
         "homepage": "",
@@ -38425,7 +38425,7 @@
           "toolchain"
         ],
         "pushed_at": "2026-12-19T18:53:23Z",
-        "updated_at": "2027-01-01T16:18:35Z",
+        "updated_at": "2027-01-02T15:05:00Z",
         "starred_at": "2025-09-26T15:10:47Z"
       },
       "summary": {
@@ -38435,7 +38435,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-19T18:53:23Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     },
     "s2rn/pentest-recon-toolkit": {
       "metadata": {
@@ -38488,12 +38488,12 @@
         "owner": "s2rn",
         "description": "",
         "stars": 388,
-        "language": "Go",
+        "language": "C",
         "url": "https://github.com/s2rn/security-toolkit",
         "homepage": "",
         "topics": [],
-        "pushed_at": "2027-01-01T10:13:23Z",
-        "updated_at": "2026-12-29T05:36:37Z",
+        "pushed_at": "2027-01-02T14:04:59Z",
+        "updated_at": "2027-01-02T15:04:57Z",
         "starred_at": "2025-10-23T21:08:06Z"
       },
       "summary": {
@@ -38509,13 +38509,13 @@
         "name": "CubeBun",
         "owner": "Yoan98",
         "description": "📄 办公、🎬 剪辑、💻 写代码，🖱️ 处理电脑大小事的 AI 助手",
-        "stars": 503,
+        "stars": 504,
         "language": "TypeScript",
         "url": "https://github.com/Yoan98/CubeBun",
         "homepage": "https://www.guanzhangai.cn",
         "topics": [],
         "pushed_at": "2026-12-31T05:11:59Z",
-        "updated_at": "2026-12-30T16:22:36Z",
+        "updated_at": "2027-01-02T09:27:32Z",
         "starred_at": "2025-05-03T13:17:31Z"
       },
       "summary": {
@@ -38525,7 +38525,7 @@
         "tags_en": []
       },
       "pushed_at": "2026-12-31T05:11:59Z",
-      "updated_at": "2027-01-01"
+      "updated_at": "2027-01-02"
     }
   }
 }

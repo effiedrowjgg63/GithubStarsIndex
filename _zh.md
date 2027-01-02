@@ -1,6 +1,6 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2027-01-01 16:31 UTC · Total: 172
+> Updated: 2027-01-02 15:14 UTC · Total: 172
 
 ---
 
@@ -193,7 +193,7 @@
 ## MayDay-wpf/snow-cli
 
 > [!info]
-> ⭐ 1,041 · TypeScript · 2026-12-24T05:59:47Z  
+> ⭐ 1,042 · TypeScript · 2027-01-02T13:57:21Z  
 > [GitHub](https://github.com/MayDay-wpf/snow-cli)  
 > `#AI智能体` `#代码自动化` `#终端工具` `#ai` `#ai-agents` `#ai-coding` 
 > Snow AI CLI 是一款终端 Agentic 编程工具，支持智能代码生成、漏洞检测、异步任务管理和 LSP 集成。通过命令注入、子代理配置和钩子自动化，提供高度可定制的 AI 编码体验，适用于开发者快速构建、审查和优化代码。
@@ -341,7 +341,7 @@
 ## Chevey339/kelivo
 
 > [!info]
-> ⭐ 5,265 · Dart · 2027-01-01T16:01:00Z  
+> ⭐ 5,278 · Dart · 2027-01-02T13:19:48Z  
 > [GitHub](https://github.com/Chevey339/kelivo) · [Website](https://kelivo.psycheas.top)  
 > `#AI智能体` `#Flutter` `#跨平台` `#ai` `#android` `#chatbot` `#chatbox` `#flutter` `#flutter-apps` `#harmony` `#harmonyos` `#ios` `#llm` `#openharmony` 
 > Kelivo 是一款基于 Flutter 开发的跨平台 LLM 聊天客户端，支持移动端（Android/iOS/Harmony）和桌面端（Windows/macOS/Linux）。具备现代化 Material You 设计、多语言支持、多 AI 服务商接入、MCP 工具集成、网页搜索、语音合成、Markdown 渲染及自定义字体等功能，提供高效智能对话体验。
@@ -351,7 +351,7 @@
 ## DigitalPlatDev/FreeDomain
 
 > [!info]
-> ⭐ 213,025 · Markdown · 2027-01-01T16:20:47Z  
+> ⭐ 213,108 · Markdown · 2027-01-02T15:11:56Z  
 > [GitHub](https://github.com/DigitalPlatDev/FreeDomain) · [Website](https://dashboard.digitalplat.org)  
 > `#免费域名` `#域名服务` `#数字身份` `#digitalplat` `#dns` `#dns-tutorial` `#documentation` `#domain` `#domain-platform` `#domain-registration` `#domainname` `#domains` `#education` `#free` `#free-domain` `#freedomain` `#internet-infrastructure` `#nameserver` 
 > DigitalPlat FreeDomain 是一个面向个人和组织的免费域名注册平台，提供 .DPDNS.ORG、.US.KG 等专属后缀域名，支持与主流 DNS 服务商（如 Cloudflare）无缝集成。项目由 DigitalPlat Foundation 创始人 Edward Hsing 独立开发维护，已服务超 40 万用户，致力于降低网络接入门槛，推动互联网开放包容。
@@ -361,7 +361,7 @@
 ## Taocrypt/LinkPass
 
 > [!info]
-> ⭐ 102 · SCSS · 2026-12-30T09:50:35Z  
+> ⭐ 103 · SCSS · 2027-01-02T08:05:45Z  
 > [GitHub](https://github.com/Taocrypt/LinkPass)  
 > `#网页工具` `#链接生成器` `#防红接口` 
 > LinkPass 是一个基于 GitHub Pages 的 QQ、微信防红链接生成工具，利用 github.io 域名的天然防红特性提供安全中转服务。核心功能包括密码保护系统、智能环境检测（自动适配社交应用内嵌或浏览器跳转）、现代化响应式界面及跨平台兼容支持，确保用户可安全分享链接。
@@ -381,7 +381,7 @@
 ## s2rn/security-toolkit
 
 > [!info]
-> ⭐ 388 · Go · 2026-12-29T05:36:37Z  
+> ⭐ 388 · C · 2027-01-02T15:04:57Z  
 > [GitHub](https://github.com/s2rn/security-toolkit)  
 > 
 > 暂无描述。
@@ -469,7 +469,7 @@
 ## s2rn/cerberust
 
 > [!info]
-> ⭐ 292 · Rust · 2027-01-01T16:18:35Z  
+> ⭐ 296 · Rust · 2027-01-02T15:05:00Z  
 > [GitHub](https://github.com/s2rn/cerberust)  
 > `#cerberus` `#rust-cli` `#toolchain` 
 > 生成失败
@@ -713,7 +713,7 @@
 ## hangwin/mcp-chrome
 
 > [!info]
-> ⭐ 12,596 · TypeScript · 2027-01-01T11:59:55Z  
+> ⭐ 12,595 · TypeScript · 2027-01-02T09:25:51Z  
 > [GitHub](https://github.com/hangwin/mcp-chrome)  
 > `#AI智能体` `#浏览器自动化` `#语义搜索` 
 > Chrome MCP Server 是一款基于 Chrome 扩展的 Model Context Protocol (MCP) 服务器，将浏览器功能暴露给 Claude 等 AI 助手，实现复杂浏览器自动化、内容分析与语义搜索。它直接利用用户现有 Chrome 环境，保留登录状态与配置，支持 20+ 工具，提供本地流式 HTTP 通信，并集成 SIMD 加速的向量数据库，实现智能跨标签页语义检索。
@@ -838,7 +838,7 @@
 ## ohosvscode/arkTS
 
 > [!info]
-> ⭐ 868 · TypeScript · 2026-12-31T09:38:27Z  
+> ⭐ 867 · TypeScript · 2027-01-02T09:14:33Z  
 > [GitHub](https://github.com/ohosvscode/arkTS) · [Website](https://marketplace.visualstudio.com/items?itemName=NailyZero.vscode-naily-ets)  
 > `#ArkTS语言` `#VSCode插件` `#鸿蒙开发` `#arkts` `#development-tools` `#harmony` `#harmonyos` `#harmonyos-next` `#huawei` `#vscode` `#vscode-extensions` 
 > Naily's ArkTS Support 是一款专为 VSCode 设计的鸿蒙 ArkTS 开发插件，提供语法高亮、智能补全、跳转、诊断、代码格式化（基于 Rust 编写的 oxk 工具链）、OpenHarmony SDK 管理、DevEco Studio 模拟器集成、hvigor 任务运行及 ArkTS 专属 Snippets 等功能，显著提升鸿蒙应用开发效率。
@@ -1112,7 +1112,7 @@
 ## ZHangZHengEric/Sage
 
 > [!info]
-> ⭐ 1,222 · Python · 2026-12-29T22:39:47Z  
+> ⭐ 1,223 · Python · 2027-01-02T10:41:39Z  
 > [GitHub](https://github.com/ZHangZHengEric/Sage) · [Website](https://zhangzhengeric.github.io/Sage/)  
 > `#AI智能体` `#任务编排` `#多智能体系统` `#agents` `#ai` `#flutter` `#llm` `#manus` `#mcp` `#multi-agent` `#python` `#rsi` `#self-evolving-agents` `#workflow` 
 > Sage 是一个生产级多智能体框架，支持任务编排、模型能力最大化及安全沙箱执行。提供可视化工作台、OpenTelemetry 全链路追踪、MCP 协议集成和跨平台桌面应用，适用于复杂任务的智能协作与自动化处理。
@@ -1240,7 +1240,7 @@
 ## kadidalax/cf-vps-monitor
 
 > [!info]
-> ⭐ 956 · TypeScript · 2026-12-29T00:39:22Z  
+> ⭐ 957 · TypeScript · 2027-01-02T08:10:04Z  
 > [GitHub](https://github.com/kadidalax/cf-vps-monitor)  
 > `#Cloudflare Worker` `#VPS监控` `#运维自动化` 
 > 基于 Cloudflare Worker 和 D1 数据库构建的轻量级 VPS 探针与网站监控面板，无需自建服务器即可部署。支持实时采集服务器状态、检测网站可用性，并提供响应式前端界面与后台管理功能，集成 Telegram 通知及自定义主题配置。
@@ -1310,7 +1310,7 @@
 ## tbphp/gpt-load
 
 > [!info]
-> ⭐ 7,276 · Go · 2027-01-01T08:44:19Z  
+> ⭐ 7,275 · Go · 2027-01-02T05:34:52Z  
 > [GitHub](https://github.com/tbphp/gpt-load) · [Website](https://gpt-load.com)  
 > `#AI智能代理` `#API网关` `#密钥管理` `#负载均衡` `#ai-gateway` `#anthropic` `#api-gateway` `#claude` `#claude-code` `#codex` `#gemini` `#gin` `#go` `#golang` `#llm` `#llm-gateway` `#load-balancer` `#openai` `#self-hosted` 
 > GPT-Load 是一个高性能企业级 AI API 透明代理服务，专为需要集成多 AI 服务的开发者和企业设计。基于 Go 构建，具备智能密钥轮询、负载均衡、故障自动恢复、动态配置热重载等特性，支持 OpenAI、Google Gemini、Anthropic Claude 等多种 AI 服务格式，提供完整的监控和管理界面。
@@ -1489,7 +1489,7 @@
 ## drl990114/MarkFlowy
 
 > [!info]
-> ⭐ 2,500 · TypeScript · 2027-01-01T03:36:45Z  
+> ⭐ 2,500 · TypeScript · 2027-01-02T10:58:39Z  
 > [GitHub](https://github.com/drl990114/MarkFlowy) · [Website](https://www.markflowy.cc)  
 > `#AI智能体` `#Markdown编辑器` `#桌面应用` `#ai` `#chatgpt` `#cross-platform` `#deepseek` `#editor` `#linux-app` `#local-first` `#macos-app` `#markdown` `#markdowneditor` `#notes-app` `#reactjs` `#rust-lang` `#tauri` `#typescript` `#windows-app` 
 > MarkFlowy 是一款现代化智能 Markdown 编辑器，基于 Tauri 框架开发，体积小巧（<20MB）且性能优异。核心功能包括内置 AI 助手（支持 Copilot、翻译、摘要）、多模式编辑（源码/WYSIWYG）、Prosemirror 引擎、多语言支持及自定义主题。适用于高效写作、文档管理和跨平台内容创作。
@@ -1565,7 +1565,7 @@
 ## ling-drag0n/CloudPaste
 
 > [!info]
-> ⭐ 2,771 · JavaScript · 2026-12-31T20:47:20Z  
+> ⭐ 2,771 · JavaScript · 2027-01-02T06:56:38Z  
 > [GitHub](https://github.com/ling-drag0n/CloudPaste) · [Website](https://doc.cloudpaste.qzz.io)  
 > `#多存储聚合` `#文件管理` `#无服务器架构` `#cloudflare` `#cloudflare-workers` `#docker` `#file-browser` `#huggingface` `#markdown` `#onedrive` `#s3` `#telegram` `#telegrambot` `#webdav` 
 > CloudPaste 是一个基于 Cloudflare Workers 的无服务器文件管理与文本分享工具，支持多存储聚合（S3、WebDAV、OneDrive、Google Drive 等），提供 30+ 文件格式在线预览及 WebDAV 挂载功能。内置 Markdown 编辑器，支持实时预览与导出，兼容 Docker 部署，适用于个人或企业轻量化云盘场景。
@@ -1634,7 +1634,7 @@
 ## Cunninger/my-ai-agent
 
 > [!info]
-> ⭐ 154 · Java · 2026-11-18T09:49:18Z  
+> ⭐ 153 · Java · 2027-01-02T10:38:43Z  
 > [GitHub](https://github.com/Cunninger/my-ai-agent)  
 > `#AI智能体` `#RAG知识库` `#Spring AI` 
 > My AI Agent 是基于 Spring Boot 和 Spring AI 构建的智能代理服务，集成阿里云灵积大模型，支持对话记忆、多模态交互及 RAG 知识库问答。项目采用模块化设计，包含智能代理（ReAct 模式）、图像搜索 MCP 服务、PGVector 向量检索等核心能力，实现自主决策与工具调用，提供高效的人机交互体验。
@@ -1729,7 +1729,7 @@
 ## Dainoar/SuperAutoStudy
 
 > [!info]
-> ⭐ 926 · Java · 2026-12-31T04:52:47Z  
+> ⭐ 927 · Java · 2027-01-02T10:24:32Z  
 > [GitHub](https://github.com/Dainoar/SuperAutoStudy)  
 > `#AI智能答题` `#SpringBoot微服务` `#教育自动化` `#java` `#llm` `#springboot` 
 > SuperAutoStudy 是基于 Spring Boot + Dubbo + RabbitMQ 的分布式超星学习通自动化刷课平台，支持多级倍速播放、断点续学和智能答题。集成百万级 Super 题库与大模型技术，具备高并发任务调度能力，提供 Docker 一键部署方案，适用于个人自部署与二次开发。
@@ -1758,7 +1758,7 @@
 ## sopaco/saga-reader
 
 > [!info]
-> ⭐ 515 · Rust · 2026-12-27T13:32:49Z  
+> ⭐ 514 · Rust · 2027-01-02T08:58:24Z  
 > [GitHub](https://github.com/sopaco/saga-reader) · [Website](https://aiqino.netlify.app/)  
 > `#AI智能体` `#Rust` `#桌面应用` `#desktop` `#llm` `#reader` `#rust` `#svelte` `#tauri` 
 > Saga Reader 是一款由 AI 驱动的极速轻量级跨平台网络阅读器，基于 Rust、Tauri 和 Svelte 构建。它通过智能订阅关键词自动抓取全网信息，利用本地或云端大模型进行内容摘要与 AI 互动，提供沉浸式阅读体验，支持 Windows、Mac 和 Linux，完全开源免费且数据本地化存储。
@@ -1847,7 +1847,7 @@
 ## Yoan98/CubeBun
 
 > [!info]
-> ⭐ 503 · TypeScript · 2026-12-30T16:22:36Z  
+> ⭐ 504 · TypeScript · 2027-01-02T09:27:32Z  
 > [GitHub](https://github.com/Yoan98/CubeBun) · [Website](https://www.guanzhangai.cn)  
 > 
 > 生成失败

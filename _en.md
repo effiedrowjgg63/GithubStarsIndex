@@ -1,6 +1,6 @@
 # ⭐ GitHub Stars Index
 
-> Updated: 2027-01-01 16:31 UTC · Total: 172
+> Updated: 2027-01-02 15:14 UTC · Total: 172
 
 ---
 
@@ -193,7 +193,7 @@
 ## MayDay-wpf/snow-cli
 
 > [!info]
-> ⭐ 1,041 · TypeScript · 2026-12-24T05:59:47Z  
+> ⭐ 1,042 · TypeScript · 2027-01-02T13:57:21Z  
 > [GitHub](https://github.com/MayDay-wpf/snow-cli)  
 > `#AI 智能体` `#Code Automation` `#Terminal Tool` `#ai` `#ai-agents` `#ai-coding` 
 > Snow AI CLI is an agentic coding tool for the terminal, enabling intelligent code generation, vulnerability scanning, and async task management. With command injection, sub-agent configuration, and hook automation, it offers a customizable AI-driven development workflow for building, reviewing, and optimizing code efficiently.
@@ -341,7 +341,7 @@
 ## Chevey339/kelivo
 
 > [!info]
-> ⭐ 5,265 · Dart · 2027-01-01T16:01:00Z  
+> ⭐ 5,278 · Dart · 2027-01-02T13:19:48Z  
 > [GitHub](https://github.com/Chevey339/kelivo) · [Website](https://kelivo.psycheas.top)  
 > `#AI 智能体` `#Cross-Platform` `#Flutter` `#ai` `#android` `#chatbot` `#chatbox` `#flutter` `#flutter-apps` `#harmony` `#harmonyos` `#ios` `#llm` `#openharmony` 
 > Kelivo is a cross-platform LLM chat client built with Flutter, supporting mobile (Android/iOS/Harmony) and desktop (Windows/macOS/Linux). It features modern Material You design, multi-language support, integration with major AI providers, MCP tools, web search, TTS, Markdown rendering, and custom fonts for an intelligent conversational experience.
@@ -351,7 +351,7 @@
 ## DigitalPlatDev/FreeDomain
 
 > [!info]
-> ⭐ 213,025 · Markdown · 2027-01-01T16:20:47Z  
+> ⭐ 213,108 · Markdown · 2027-01-02T15:11:56Z  
 > [GitHub](https://github.com/DigitalPlatDev/FreeDomain) · [Website](https://dashboard.digitalplat.org)  
 > `#Digital Identity` `#Domain Service` `#Free Domain` `#digitalplat` `#dns` `#dns-tutorial` `#documentation` `#domain` `#domain-platform` `#domain-registration` `#domainname` `#domains` `#education` `#free` `#free-domain` `#freedomain` `#internet-infrastructure` `#nameserver` 
 > DigitalPlat FreeDomain offers free domain registration for individuals and organizations with exclusive extensions like .DPDNS.ORG and .US.KG. Built and maintained by Edward Hsing, founder of DigitalPlat Foundation, it integrates seamlessly with popular DNS providers such as Cloudflare. With over 400,000 domains registered, it empowers users to establish a digital presence at zero cost, promoting open access to the web.
@@ -361,7 +361,7 @@
 ## Taocrypt/LinkPass
 
 > [!info]
-> ⭐ 102 · SCSS · 2026-12-30T09:50:35Z  
+> ⭐ 103 · SCSS · 2027-01-02T08:05:45Z  
 > [GitHub](https://github.com/Taocrypt/LinkPass)  
 > `#Anti-Redirect API` `#Link Generator` `#Web Tool` 
 > LinkPass is a GitHub Pages-based tool for generating anti-redirection (anti-fang-hong) links for QQ and WeChat, leveraging the native anti-blocking properties of github.io domains. It features password protection, intelligent environment detection (adapting to in-app or browser contexts), a responsive UI, and cross-platform compatibility for secure link sharing.
@@ -381,7 +381,7 @@
 ## s2rn/security-toolkit
 
 > [!info]
-> ⭐ 388 · Go · 2026-12-29T05:36:37Z  
+> ⭐ 388 · C · 2027-01-02T15:04:57Z  
 > [GitHub](https://github.com/s2rn/security-toolkit)  
 > 
 > 暂无描述。
@@ -469,7 +469,7 @@
 ## s2rn/cerberust
 
 > [!info]
-> ⭐ 292 · Rust · 2027-01-01T16:18:35Z  
+> ⭐ 296 · Rust · 2027-01-02T15:05:00Z  
 > [GitHub](https://github.com/s2rn/cerberust)  
 > `#cerberus` `#rust-cli` `#toolchain` 
 > Generation failed
@@ -713,7 +713,7 @@
 ## hangwin/mcp-chrome
 
 > [!info]
-> ⭐ 12,596 · TypeScript · 2027-01-01T11:59:55Z  
+> ⭐ 12,595 · TypeScript · 2027-01-02T09:25:51Z  
 > [GitHub](https://github.com/hangwin/mcp-chrome)  
 > `#AI 智能体` `#Browser Automation` `#Semantic Search` 
 > Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) server that exposes browser functionality to AI assistants like Claude, enabling complex automation, content analysis, and semantic search. It leverages your existing Chrome browser with preserved login states and settings, supports 20+ tools, offers local streamable HTTP communication, and features SIMD-accelerated vector database for intelligent tab content discovery.
@@ -838,7 +838,7 @@
 ## ohosvscode/arkTS
 
 > [!info]
-> ⭐ 868 · TypeScript · 2026-12-31T09:38:27Z  
+> ⭐ 867 · TypeScript · 2027-01-02T09:14:33Z  
 > [GitHub](https://github.com/ohosvscode/arkTS) · [Website](https://marketplace.visualstudio.com/items?itemName=NailyZero.vscode-naily-ets)  
 > `#ArkTS Language` `#HarmonyOS Development` `#VSCode Extension` `#arkts` `#development-tools` `#harmony` `#harmonyos` `#harmonyos-next` `#huawei` `#vscode` `#vscode-extensions` 
 > Naily's ArkTS Support is a VSCode extension for HarmonyOS ArkTS development, offering syntax highlighting, intelligent completion, navigation, diagnostics, code formatting (via Rust-based oxk toolchain), OpenHarmony SDK management, DevEco Studio emulator integration, hvigor task execution, and ArkTS-specific snippets to enhance development efficiency.
@@ -1112,7 +1112,7 @@
 ## ZHangZHengEric/Sage
 
 > [!info]
-> ⭐ 1,222 · Python · 2026-12-29T22:39:47Z  
+> ⭐ 1,223 · Python · 2027-01-02T10:41:39Z  
 > [GitHub](https://github.com/ZHangZHengEric/Sage) · [Website](https://zhangzhengeric.github.io/Sage/)  
 > `#AI Agents` `#Multi-Agent System` `#Task Orchestration` `#agents` `#ai` `#flutter` `#llm` `#manus` `#mcp` `#multi-agent` `#python` `#rsi` `#self-evolving-agents` `#workflow` 
 > Sage is a production-ready multi-agent framework enabling complex task orchestration, model capability maximization, and secure sandbox execution. It features a visual workbench, OpenTelemetry tracing, MCP protocol support, and cross-platform desktop apps for intelligent collaboration and automation.
@@ -1240,7 +1240,7 @@
 ## kadidalax/cf-vps-monitor
 
 > [!info]
-> ⭐ 956 · TypeScript · 2026-12-29T00:39:22Z  
+> ⭐ 957 · TypeScript · 2027-01-02T08:10:04Z  
 > [GitHub](https://github.com/kadidalax/cf-vps-monitor)  
 > `#Cloudflare Worker` `#DevOps Automation` `#Server Monitoring` 
 > A lightweight VPS probe and website monitoring panel built on Cloudflare Workers and D1 database, deployable without a dedicated server. It enables real-time server status collection, website uptime checks, responsive UI, admin dashboard, Telegram alerts, and customizable themes.
@@ -1310,7 +1310,7 @@
 ## tbphp/gpt-load
 
 > [!info]
-> ⭐ 7,276 · Go · 2027-01-01T08:44:19Z  
+> ⭐ 7,275 · Go · 2027-01-02T05:34:52Z  
 > [GitHub](https://github.com/tbphp/gpt-load) · [Website](https://gpt-load.com)  
 > `#AI Proxy` `#API Gateway` `#Key Management` `#Load Balancing` `#ai-gateway` `#anthropic` `#api-gateway` `#claude` `#claude-code` `#codex` `#gemini` `#gin` `#go` `#golang` `#llm` `#llm-gateway` `#load-balancer` `#openai` `#self-hosted` 
 > GPT-Load is a high-performance, enterprise-grade transparent proxy service for AI APIs, designed for developers and enterprises integrating multiple AI services. Built with Go, it features intelligent key rotation, load balancing, automatic failure recovery, hot-reload configuration, and comprehensive monitoring. Supports OpenAI, Google Gemini, and Anthropic Claude APIs with a Vue 3 management interface.
@@ -1489,7 +1489,7 @@
 ## drl990114/MarkFlowy
 
 > [!info]
-> ⭐ 2,500 · TypeScript · 2027-01-01T03:36:45Z  
+> ⭐ 2,500 · TypeScript · 2027-01-02T10:58:39Z  
 > [GitHub](https://github.com/drl990114/MarkFlowy) · [Website](https://www.markflowy.cc)  
 > `#AI 智能体` `#Markdown Editor` `#桌面应用` `#ai` `#chatgpt` `#cross-platform` `#deepseek` `#editor` `#linux-app` `#local-first` `#macos-app` `#markdown` `#markdowneditor` `#notes-app` `#reactjs` `#rust-lang` `#tauri` `#typescript` `#windows-app` 
 > MarkFlowy is a modern, intelligent Markdown editor built with Tauri for lightweight performance (<20MB). It features integrated AI (Copilot, translation, summarization), multi-mode editing (source/WYSIWYG), Prosemirror core, custom themes, and cross-platform support. Designed for efficient writing, document management, and content creation.
@@ -1565,7 +1565,7 @@
 ## ling-drag0n/CloudPaste
 
 > [!info]
-> ⭐ 2,771 · JavaScript · 2026-12-31T20:47:20Z  
+> ⭐ 2,771 · JavaScript · 2027-01-02T06:56:38Z  
 > [GitHub](https://github.com/ling-drag0n/CloudPaste) · [Website](https://doc.cloudpaste.qzz.io)  
 > `#File Management` `#Multi-Storage Integration` `#Serverless Architecture` `#cloudflare` `#cloudflare-workers` `#docker` `#file-browser` `#huggingface` `#markdown` `#onedrive` `#s3` `#telegram` `#telegrambot` `#webdav` 
 > CloudPaste is a serverless file management and text sharing tool built on Cloudflare Workers, supporting multi-storage aggregation (S3, WebDAV, OneDrive, Google Drive, etc.), online preview for 30+ file formats, and WebDAV mounting. It features an integrated Markdown editor with real-time preview and export to PDF/HTML, deployable via Docker or Cloudflare Workers.
@@ -1634,7 +1634,7 @@
 ## Cunninger/my-ai-agent
 
 > [!info]
-> ⭐ 154 · Java · 2026-11-18T09:49:18Z  
+> ⭐ 153 · Java · 2027-01-02T10:38:43Z  
 > [GitHub](https://github.com/Cunninger/my-ai-agent)  
 > `#AI 智能体` `#RAG Knowledge Base` `#Spring AI` 
 > My AI Agent is an intelligent proxy service built on Spring Boot and Spring AI, integrating Alibaba Cloud Lingji large models to support conversation memory, multimodal interaction, and RAG-based knowledge base Q&A. It features a modular architecture with autonomous AI agents (ReAct pattern), image search MCP services, and PGVector vector retrieval, enabling decision-making and tool invocation for advanced human-AI interaction.
@@ -1729,7 +1729,7 @@
 ## Dainoar/SuperAutoStudy
 
 > [!info]
-> ⭐ 926 · Java · 2026-12-31T04:52:47Z  
+> ⭐ 927 · Java · 2027-01-02T10:24:32Z  
 > [GitHub](https://github.com/Dainoar/SuperAutoStudy)  
 > `#AI-Powered Q&A` `#Education Automation` `#SpringBoot Microservices` `#java` `#llm` `#springboot` 
 > SuperAutoStudy is an open-source, self-deployable automation platform for Chaoxing Learning Platform, built on Spring Boot + Dubbo + RabbitMQ. It supports multi-speed video playback, auto-answering via a million-level Super Q&A database and AI models, with distributed task scheduling and Redis caching. Features Docker Compose deployment for ARM/x86.
@@ -1758,7 +1758,7 @@
 ## sopaco/saga-reader
 
 > [!info]
-> ⭐ 515 · Rust · 2026-12-27T13:32:49Z  
+> ⭐ 514 · Rust · 2027-01-02T08:58:24Z  
 > [GitHub](https://github.com/sopaco/saga-reader) · [Website](https://aiqino.netlify.app/)  
 > `#AI 智能体` `#Desktop Application` `#Rust` `#desktop` `#llm` `#reader` `#rust` `#svelte` `#tauri` 
 > Saga Reader is a blazing-fast, lightweight cross-platform internet reader powered by AI. Built with Rust, Tauri & Svelte, it automatically retrieves content based on user-defined keywords using cloud or local LLMs for summarization and interactive AI discussions, offering a secure, ad-free, and fully open-source reading experience across Windows, Mac, and Linux.
@@ -1847,7 +1847,7 @@
 ## Yoan98/CubeBun
 
 > [!info]
-> ⭐ 503 · TypeScript · 2026-12-30T16:22:36Z  
+> ⭐ 504 · TypeScript · 2027-01-02T09:27:32Z  
 > [GitHub](https://github.com/Yoan98/CubeBun) · [Website](https://www.guanzhangai.cn)  
 > 
 > Generation failed
